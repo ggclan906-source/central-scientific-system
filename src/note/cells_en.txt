@@ -124,7 +124,7 @@
 Отделка и двери|Finishes and doors
 Ярус −3, техническая|Tier −3, technical
 Ярусы −2 и −1, классика|Tiers −2 and −1, classical
-Двери и ворота, 182 шт.|Doors and gates, 182 pcs
+Двери и ворота, 188 шт.|Doors and gates, 188 pcs
 ведомость дверей, лист 14|door schedule, sheet 14
 Мебель и пульты|Furniture and consoles
 допущение, без версии 2|assumption, without version 2

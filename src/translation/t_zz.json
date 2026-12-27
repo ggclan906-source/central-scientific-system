@@ -1,1 +1,27 @@
-{"С": "N", "Дом\nохладителей": "Cooler\nhouse", "Охладители": "Coolers", "Масштаб 1:555": "Scale 1:555"}
+{
+"С": "N",
+"Дом\nохладителей": "Cooler\nhouse",
+"Охладители": "Coolers",
+"Масштаб 1:555": "Scale 1:555",
+"Подземный комплекс. Комплект CSS-HQ-AR-001, ред. 14": "Underground complex. Set CSS-HQ-AR-001, rev. 14",
+"Дизель-генератор 2,5 МВт (1 рабочий + 1 ре…": "Diesel generator 2.5 MW (1 duty + 1 spare)",
+"Баки воды: 2 пожарных и 2 питьевых": "Water tanks: 2 fire and 2 drinking",
+"Энергоцентр Б: дизели 2 × 2,5 МВт": "Energy centre B: diesels 2 × 2.5 MW",
+"Энергоцентр А: дизели 2 × 2,5 МВт": "Energy centre A: diesels 2 × 2.5 MW",
+"Водная станция": "Water station",
+"Насосная стоков": "Drainage pump room",
+"Кабельная шахта, запад": "Cable shaft, west",
+"Кабельная шахта, восток": "Cable shaft, east",
+"Позиции: 8 — Дизель-генератор 2,5 МВт (1 рабочий + 1 резерв); 9 — Сухой трансформатор 1,6 МВА; 10 — Шкафы батарей: 480 В, 1000 А·ч": "Items: 8 — diesel generator 2.5 MW (1 duty + 1 spare); 9 — dry-type transformer 1.6 MVA; 10 — battery cabinets: 480 V, 1000 Ah",
+"Больше 50 м: 9.3 (−3) — 65 м, 9.4 (−3) — 64 м, 3 (−3) — 64 м, 5.1 (−1) — 57 м, 8.7 (−3) — 54 м, 5.3 (−3) — 52 м, 5.6 (−2) — 51 м, 1 (−3) — 51 м. Погрешность счёта до 8 %, поэтому 51–54 м — это граница нормы. Остальное ещё надо исправить.": "Over 50 m: 9.3 (−3) — 65 m, 9.4 (−3) — 64 m, 3 (−3) — 64 m, 5.1 (−1) — 57 m, 8.7 (−3) — 54 m, 5.3 (−3) — 52 m, 5.6 (−2) — 51 m, 1 (−3) — 51 m. The counting error is up to 8 %, so 51–54 m is on the edge of the norm. The rest still has to be corrected.",
+"Ярус −3 (отм. +795.000): 13 291 м²": "Tier −3 (level +795.000): 13 291 m²",
+"Итого: ≈ 23 426 м²  (лифты  лестницы и шахта учтены на каждом ярусе)": "Total: ≈ 23 426 m²  (lifts, stairs and shafts counted on every tier)",
+"Всего 182 дверей и ворот (без дверей лифта). Номер на плане — тот же, что здесь. Описание типов — лист 15.": "182 doors and gates in total (lift doors not included). Plan numbers match this list. Types are described on sheet 15.",
+"до 1 901": "up to 1 901",
+"Итого по дверям: ≈ 2,5 млн CHF. Цены за м² — моё допущение для порядка величин, не предложение поставщика.": "Doors in total: ≈ 2.5 million CHF. Prices per m² are my order-of-magnitude assumption, not a supplier's offer.",
+"Дизельные — 3,6 × 3,3 м со стороны 0.1: дизель 2,6 м. Топливные — 3,0 × 3,0 м, баки 3.1 — ворота 4,2 × 3,4 м. Батареи — 1,4 × 2,2 м.": "Diesel rooms: 3.6 × 3.3 m on the 0.1 side; a diesel is 2.6 m wide. Fuel rooms: 3.0 × 3.0 m, tanks in 3.1: gate 4.2 × 3.4 m. Batteries: 1.4 × 2.2 m.",
+"КС-З – 0.1": "KS-W – 0.1",
+"КС-В – 0.1": "KS-E – 0.1",
+"КС-З": "KS-W",
+"КС-В": "KS-E"
+}

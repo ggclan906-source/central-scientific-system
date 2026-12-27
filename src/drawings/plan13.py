@@ -1,4 +1,4 @@
-"""CSS — подземный комплекс, ред. 13: поэтажные планы ярусов −3/−2/−1, разрезы, ведомость. Комплект А3, эскиз."""
+"""CSS — подземный комплекс, ред. 14: поэтажные планы ярусов −3/−2/−1, разрезы, ведомость. Комплект А3, эскиз."""
 import math
 import matplotlib
 matplotlib.use('Agg')
@@ -13,7 +13,7 @@ plt.rcParams['font.family'] = 'DejaVu Sans'
 MM = 1 / 25.4
 A3 = (420, 297)
 ROCK = '#efeeea'
-DATE = '24.12.2026'
+DATE = '27.12.2026'
 NSHEETS = 22
 VERT = ('lift', 'stair', 'shaft')
 WALLS = TD.walls()
@@ -28,7 +28,7 @@ def frame(title, sheet_no, scale_txt):
     for yy in (15, 25, 32): ax.plot([x0, x0 + 185], [y0 + yy] * 2, lw=0.4, color='k')
     for xx in (120, 150): ax.plot([x0 + xx] * 2, [y0, y0 + 25], lw=0.4, color='k')
     ax.text(x0 + 3, y0 + 35.5, 'Central Scientific System (CSS) · Штаб-квартира, Хасли (вымышленный проект)', fontsize=7.2, va='center')
-    ax.text(x0 + 3, y0 + 28.5, 'Подземный комплекс. Комплект CSS-HQ-AR-001, ред. 13', fontsize=7.2, va='center')
+    ax.text(x0 + 3, y0 + 28.5, 'Подземный комплекс. Комплект CSS-HQ-AR-001, ред. 14', fontsize=7.2, va='center')
     ax.text(x0 + 3, y0 + 20, title, fontsize=8.6, va='center', weight='bold')
     ax.text(x0 + 3, y0 + 11.8, f'Масштаб {scale_txt}', fontsize=6.6, va='center')
     ax.text(x0 + 3, y0 + 7.2, 'Задание, правки, утверждает: И. С. (на согласовании)', fontsize=5.6, va='center'); ax.text(x0 + 3, y0 + 4.4, 'Расчёты и программа: Claude (ИИ). Чертёж построен программой plan13.py', fontsize=5.6, va='center'); ax.text(x0 + 3, y0 + 1.7, f'Совместная разработка · {DATE}', fontsize=5.6, va='center')
@@ -229,11 +229,12 @@ def plan_sheet(pdf, t, region, sheet_no, title, cuts=True, legend_pos=None, pos_
     lst = [r for r, kind in rooms if kind == 'own' and r['kind'] not in ('conn', 'pass') and r['y'] + r['h'] > y0r and r['y'] < y1r and x0r < r['x'] + r['w'] / 2 < x1r]
     lst += [r for r in TD.R if r['kind'] in VERT and (r['tier'] == t or r['tier'] == 0 and r['hgt'] > 10) and x0r < r['x'] < x1r and r not in lst]
     ax.text(rx, ry, 'Помещения на листе (подробно — лист 12)', fontsize=7, weight='bold')
+    pr = min(3.6, (ry - 5 - 47) / max(1, min(len(lst), col) - 1))
     for i, r in enumerate(lst[:col * 2]):
         c, rw = divmod(i, col)
         nm = r['name'] if len(r['name']) <= 38 else r['name'][:36] + '…'
-        ax.text(rx + c * 78, ry - 5 - rw * 3.6, r['no'], fontsize=5.4, weight='bold')
-        ax.text(rx + c * 78 + 7, ry - 5 - rw * 3.6, nm, fontsize=5.4)
+        ax.text(rx + c * 78, ry - 5 - rw * pr, r['no'], fontsize=5.4, weight='bold')
+        ax.text(rx + c * 78 + 7, ry - 5 - rw * pr, nm, fontsize=5.4)
     if detail:
         n = {l: sum(q['lvl'] == l for q in TD.SENS if not q['room'].startswith('9.')) for l in ('low', 'high', 'tablo')}
         for i, s_ in enumerate(['Газовая безопасность криогенной зоны',

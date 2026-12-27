@@ -334,7 +334,7 @@ func _ladders():                                          # лестницы в 
 		var q = LAD.lad[i]; var b := StaticBody3D.new(); var c := CollisionShape3D.new(); var s := BoxShape3D.new(); s.size = Vector3(.10, float(q.z1) - float(q.z0) + .8, .56); c.shape = s; b.add_child(c); b.set_meta("lad", i)
 		b.position = Vector3(q.x, (float(q.z0) + float(q.z1)) / 2 + .4, -float(q.y)); add_child(b)
 func use_ladder(i):
-	var q = LAD.lad[i]; var y: float = -float(q.y); var a := Vector3(q.bx, float(q.z0) + .02, y); var b := Vector3(q.bx, float(q.z1) + .06, y); var e := Vector3(q.ex, float(q.z1) + .06, y)
+	var q = LAD.lad[i]; var y: float = -float(q.y); var a := Vector3(q.bx, float(q.z0) + .02, y); var b := Vector3(q.bx, float(q.z1) + .06, y); var e := Vector3(q.ex, float(q.z1) + .06, -float(q.get("ey", q.y)))
 	climb_p = [player.position, a, b, e] if player.position.y < float(q.z1) - .4 else [player.position, b, a]
 	climb_t = 0.0; set_low(true)
 func _climb_step(dt: float):                               # E: подъём или спуск сам собой
@@ -491,7 +491,7 @@ func _ui():
 	var mk := func(txt, sz, col, preset, off, al := 0):
 		var l := Label.new(); l.text = txt; l.add_theme_font_size_override("font_size", sz); l.add_theme_color_override("font_color", col); l.add_theme_color_override("font_shadow_color", Color(0, 0, 0, .8)); l.add_theme_constant_override("shadow_offset_x", 1); l.add_theme_constant_override("shadow_offset_y", 1)
 		root.add_child(l); l.set_anchors_and_offsets_preset(preset, Control.PRESET_MODE_MINSIZE); l.horizontal_alignment = al; l.grow_horizontal = Control.GROW_DIRECTION_BOTH if al == 1 else (Control.GROW_DIRECTION_BEGIN if al == 2 else Control.GROW_DIRECTION_END); l.grow_vertical = Control.GROW_DIRECTION_BEGIN if off.y < 0 else Control.GROW_DIRECTION_END; l.offset_left += off.x; l.offset_right += off.x; l.offset_top += off.y; l.offset_bottom += off.y; l.mouse_filter = Control.MOUSE_FILTER_IGNORE; return l
-	mk.call("CSS · Штаб-квартира · версия 1.1", 17, Color(.95, .80, .50), Control.PRESET_TOP_LEFT, Vector2(20, 14))
+	mk.call("CSS · Штаб-квартира · версия 1.2", 17, Color(.95, .80, .50), Control.PRESET_TOP_LEFT, Vector2(20, 14))
 	ui.room = mk.call("", 21, Color(1, .97, .90), Control.PRESET_TOP_LEFT, Vector2(20, 38)); ui.fps = mk.call("", 14, Color(1, 1, 1, .5), Control.PRESET_TOP_RIGHT, Vector2(-20, 14), 2)
 	ui.cross = mk.call("•", 18, Color.WHITE, Control.PRESET_CENTER, Vector2(0, -13), 1); ui.hint = mk.call("", 22, Color(1, .86, .55), Control.PRESET_CENTER, Vector2(0, 40), 1); ui.msg = mk.call("", 22, Color.WHITE, Control.PRESET_CENTER_BOTTOM, Vector2(0, -90), 1); ui.pos = mk.call("", 18, Color(1, .9, .6), Control.PRESET_BOTTOM_RIGHT, Vector2(-20, -20), 2); ui.pos.visible = false; ui.speed = mk.call("", 26, Color(1, .95, .8), Control.PRESET_BOTTOM_RIGHT, Vector2(-24, -24), 2)
 	ui.help = mk.call("W A S D — идти    Shift — быстрее    Пробел — прыжок    C — пригнуться    E или клик — двери и кнопки лифта\nV — вид за машиной    P — посты охраны    F — фонарь    1 / 2 / 3 — ярус −1 / −2 / −3    4 — машинный зал    8 — криооператорская    5 — портал    6 — здание совета    7 — гора в разрезе    9 / 0 — энергоцентры А / Б    минус — дочерние    T — выходы лестниц\nF12 — снимок с координатами    G — качество    N — звук шагов    Esc — меню    H — скрыть это", 16, Color(1, 1, 1, .82), Control.PRESET_BOTTOM_LEFT, Vector2(20, -18))

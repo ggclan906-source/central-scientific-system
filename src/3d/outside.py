@@ -16,7 +16,7 @@ from scipy.interpolate import RegularGridInterpolator
 Z0=TP.Z0
 def fb(x,y,s,octv,seed): return np.zeros_like(x)
 def natural(x,y): return TP._H(*TP.world(x,y))-Z0
-PL=[(L9.VC[0]-17,L9.VC[1]-15,L9.VC[0]+17,L9.VC[1]+12,L9.VC[2]-.12,5.0),(-772,43,-737.6,61.5,L9.GH[2]-.12,5.0),(280,-45,300,-25,109.4,9.0),(147,18,177,48,106.55,8.0),(171.5,4.5,178.5,15.5,106.7,5.0),(189.5,4.5,196.5,15.5,106.7,5.0),(31,114,39,122,117.7,4.0),(-745,80,-722,101,-3.80,4.0),(-703,45.5,-662,74.5,ZY-.05,1.0),(60,24,111,88,ZT-.15,16.0)]
+PL=[(L9.VC[0]-17,L9.VC[1]-15,L9.VC[0]+17,L9.VC[1]+12,L9.VC[2]-.12,5.0),(-698.6,74.6,-663.2,92.8,L9.GH[2]-.12,3.0),(-703.4,30.2,-676.8,46,ZY-.12,1.2),(280,-45,300,-25,109.4,9.0),(147,18,177,48,106.55,8.0),(171.5,4.5,178.5,15.5,106.7,5.0),(189.5,4.5,196.5,15.5,106.7,5.0),(31,114,39,122,117.7,4.0),(-745,80,-722,101,-3.80,4.0),(-703,45.5,-662,74.5,ZY-.05,1.0),(60,24,111,88,ZT-.15,16.0)]
 _zc=float(L9.roads(np.array([4.]),np.array([70.5]),natural(np.array([4.]),np.array([70.5])))[0]); PL+=[(-804,115.5,-744,153.5,L9.VC[2]-.12,5.0),(-748,115.5,-742.5,126,L9.VC[2]-.12,5.0),(-1.0,75.6,9.5,81.8,_zc,2.0)]
 KIO=[]                                                                             # домики над лестницами: ровное место перед дверью
 for x0,y0,x1,y1,top,no,yf,d in STAIRS:
@@ -167,21 +167,23 @@ for i_ in range(40):
 for k in range(7): x=px+1.6+k*2.2; lamptube(x,60,1.0,1.4,'y',1.6,9,'neutral',False)
 sign(px-1.23,60,2.7,8.6,2.75,270,'emblem',.4); sign(px-1.23,60,.05,7.4,.5,270,'portal',.6); [box(px-1.35,y-.12,-1.6,px-1.2,y+.12,-1.0,'glow_warm') for y in (55.2,64.8)]; [light(px-2.4,y,-1.6,2.2,9,'warm',False,far=1) for y in (55.2,64.8)]
 XF.pop(); px=PXM; zy=ZY
-GATES=[dict(id='gw',p=[-45.74,60,1.70],s=[.22,5.3,3.72],mv=[0,0,3.75],r=11,grp='GATE_gw'),dict(id='gp',p=[px+.9,60,-3.55+DZP],s=[.24,8.0,5.2],mv=[0,0,5.1],r=15,grp='GATE_gp'),dict(id='bar',p=[-700.05,60.0,ZY+1.0],s=[.12,9.6,.12],hl=4.7,mv=[0,0,0],rot=78,r=11,grp='GATE_bar')]
+GATES=[dict(id='gw',p=[-45.74,60,2.18],s=[.22,5.3,4.68],mv=[0,0,4.72],r=11,grp='GATE_gw'),dict(id='gp',p=[px+.9,60,-3.55+DZP],s=[.24,8.0,5.2],mv=[0,0,5.1],r=15,grp='GATE_gp'),dict(id='bar',p=[-700.05,60.0,ZY+1.0],s=[.12,9.6,.12],hl=4.7,mv=[0,0,0],rot=78,r=11,grp='GATE_bar')]
 def gatemesh(g,w,h,nx_):
     global G; G=g; box(-.10,-w/2,-h/2,.10,w/2,h/2,'armor',.01)
     for s_ in (-1,1):
         for k in range(5): z=-h/2+.3+k*(h-.6)/4; box(s_*.10,-w/2+.05,z-.06,s_*.17,w/2-.05,z+.06,'armor',.012)
         for k in range(nx_): y=-w/2+.1+k*(w-.2)/(nx_-1); box(s_*.10,y-.06,-h/2+.03,s_*.18,y+.06,h/2-.05,'armor',.012)
         [box(s_*.182,-w/2+.05+q*.4,-h/2+.02,s_*.184,-w/2+.25+q*.4,-h/2+.28,'yellow') for q in range(int(w/.4))]
-gatemesh('GATE_gw',5.3,3.72,5); gatemesh('GATE_gp',8.0,5.2,7)
+gatemesh('GATE_gw',5.3,4.68,5); gatemesh('GATE_gp',8.0,5.2,7)
 G='GATE_bar'; [box(-.05,k*1.0-4.8,-.06,.05,min(k*1.0-3.8,4.8),.06,'red' if k%2 else 'white') for k in range(10)]
 exec(open('furn9.py').read().split('# ---------------------------------------------------------------- ярус −1')[0])
 
 G='yard'; zy=ZY; XR=[]; box(-702.8,45.5,zy-1.4,PXM-.1,74.5,zy,'asphalt',solid=True)
 for y,s_ in ((45.5,-1),(74.5,1)):                                # подпорные стены по высоте склона
     for k in range(14):
-        x0=-703+k*41/14; x1=x0+41/14; h=max(float(natural(np.array([u]),np.array([y+s_*v]))[0]) for u in (x0,(x0+x1)/2,x1) for v in (.4,1.5)); t=max(zy+.9,h+.55); box(x0,min(y,y+s_*.45),zy-1.6,x1,max(y,y+s_*.45),t,'concrete',.02,solid=True); box(x0-.02,min(y-s_*.05,y+s_*.5),t,x1+.02,max(y-s_*.05,y+s_*.5),t+.12,'concrete',.02,solid=True)
+        x0=-703+k*41/14; x1=x0+41/14
+        if s_<0 and x1<-677.5 or s_>0 and -680.5<(x0+x1)/2<-667: continue      # здесь дом охладителей и въезд к гаражу
+        h=max(float(natural(np.array([u]),np.array([y+s_*v]))[0]) for u in (x0,(x0+x1)/2,x1) for v in (.4,1.5)); t=max(zy+.9,h+.55); box(x0,min(y,y+s_*.45),zy-1.6,x1,max(y,y+s_*.45),t,'concrete',.02,solid=True); box(x0-.02,min(y-s_*.05,y+s_*.5),t,x1+.02,max(y-s_*.05,y+s_*.5),t+.12,'concrete',.02,solid=True)
 for y0,y1 in ((45.05,50.55),(69.45,74.95)):
     h=max(float(natural(np.array([u]),np.array([v]))[0]) for u in (-662,-661) for v in np.linspace(y0,y1,5)); box(PXM-1.0,y0,zy-1.6,PXM,y1,max(h+.6,8.75),'concrete',.02,solid=True)
 [box(-700+k*6,59.92,zy+.004,-697+k*6,60.08,zy+.012,'white') for k in range(6)]; [box(-698+k*3.0,69.4,zy+.004,-697.9+k*3.0,74.0,zy+.012,'white') for k in range(9)]
@@ -253,9 +255,10 @@ def auto(g):
 def wheel(g):
     global G; G=g; cyl(-.12,0,0,.40,.24,'rubber',36,'X',bev=.04); [cyl(s_*.121-.004,0,0,.25,.01,'steel',28,'X') for s_ in (-1,1)]; [box(-.13,.05*math.cos(a)-.02+.13*math.cos(a),.13*math.sin(a)-.02,.13,.05*math.cos(a)+.02+.13*math.cos(a),.13*math.sin(a)+.02,'black') for a in [k*math.pi*2/5 for k in range(5)]]
 exec(open('surf9.py').read())
+exec(open('elek26o.py').read())
 sg=len(SIGNS); auto('AUTO0'); CARSIGNS=SIGNS[sg:]; del SIGNS[sg:]; wheel('AUTOW')
 zt=ZT-.15
-for i,(x,y,z_,a) in enumerate(((-696.4,71.7,zy,0),(-693.4,71.7,zy,0),(-687.4,71.7,zy,0),(-678.4,71.7,zy,0),(66,45,zt,0),(66,48.2,zt,0) if False else (107.5,60,zt,0))):
+for i,(x,y,z_,a) in enumerate(((-696.4,71.7,zy,0),(-693.4,71.7,zy,0),(-687.4,71.7,zy,0),(-690.4,71.7,zy,0),(66,45,zt,0),(66,48.2,zt,0) if False else (107.5,60,zt,0))):
     with at(x,y,z_,a): auto('parked'); [ (cyl(sx*.80-.12,yy,.40,.40,.24,'rubber',30,'X'),cyl(sx*.925-.005,yy,.40,.25,.01,'steel',24,'X')) for sx in (-1,1) for yy in (1.42,-1.38)]; col(-.95,-2.25,0,.95,2.25,1.8)
 CARS=[[-30.5,58.45,-.15,90],[-688,64,zy,90],[66.0,56,zt,0]]
 # ================================================================ участок тоннеля 30 м (повторяется 20 раз с уклоном 1 %)

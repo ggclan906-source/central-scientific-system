@@ -431,3 +431,20 @@ for k_,sp in UKS.items():
         for a,x,y in (('→',80,200),('←',432,200),('↑',256,385),('↓',256,80)): arrow(d,x,y,34,a,WHT)
         d.text((256,455),'СБОРНЫЙ ПУНКТ',font=fit(d,'СБОРНЫЙ ПУНКТ',470,54),fill=WHT,anchor='mm')
     im.save(f'godot/sign/{k_}.png')
+# ---------- версия 1.2: электрика (elek26*.py)
+for f_ in ('el_signs.json','el_signs_o.json'):
+    if not os.path.exists(f_): continue
+    for k_,(kd,*t) in json.load(open(f_)).items():
+        if k_ not in size: continue
+        RD_,BL_,DK_,CR_=(190,40,34,255),(30,100,170,255),(24,26,30,255),(238,233,218,255)
+        if kd=='name': im,d=new(k_,220,CR_); d.rectangle([0,0,im.width-1,219],outline=DK_,width=8); d.text((im.width/2,88),t[0],font=fit(d,t[0],im.width-60,120),fill=DK_,anchor='mm'); d.text((im.width/2,178),t[1],font=F(48,False),fill=DK_,anchor='mm')
+        elif kd=='avr':                                    # мнемосхема: два ввода и переключатель
+            im,d=new(k_,360,(18,22,26,255)); W=im.width; c=W/2
+            for x,cl,n_ in ((W*.26,RD_,t[0]),(W*.74,BL_,t[1])): d.line([(x,70),(x,170)],fill=cl,width=12); d.text((x,40),n_,font=F(52),fill=(255,255,255),anchor='mm'); d.ellipse([x-13,160,x+13,186],fill=cl)
+            d.line([(W*.26,176),(c,262),(c,318)],fill=(120,230,140),width=12); d.ellipse([c-13,250,c+13,276],fill=(120,230,140)); d.text((c,338),'АВР',font=F(40),fill=(255,196,90),anchor='mm')
+        elif kd=='meter': im,d=new(k_,200,(8,14,10,255)); d.text((im.width/2,62),'400 В',font=F(66),fill=(120,240,150),anchor='mm'); d.text((im.width/2,142),'50,0 Гц',font=F(56),fill=(120,240,150),anchor='mm')
+        elif kd=='volt': im,d=new(k_,200,(250,205,40,255)); W=im.width; c=W/2; d.polygon([(c+14,18),(c-46,112),(c-4,112),(c-18,182),(c+46,84),(c+4,84)],fill=(20,20,20)); d.rectangle([0,0,W-1,199],outline=(20,20,20),width=8)
+        elif kd=='room': im,d=new(k_,300,CR_); d.rectangle([0,0,im.width,22],fill=(31,58,95)); d.text((26,110),t[0],font=fit(d,t[0],im.width-52,110),fill=DK_,anchor='lm'); d.text((26,218),t[1],font=fit(d,t[1],im.width-52,54,False),fill=DK_,anchor='lm')
+        elif kd=='hv': im,d=new(k_,160,(250,205,40,255)); d.text((im.width/2,82),t[0],font=fit(d,t[0],im.width-50,96),fill=(20,20,20),anchor='mm')
+        elif kd=='big': im,d=new(k_,240,(31,58,95,255)); d.text((im.width/2,84),t[0],font=fit(d,t[0],im.width-50,110),fill=(255,255,255),anchor='mm'); d.text((im.width/2,186),t[1],font=fit(d,t[1],im.width-50,60,False),fill=(214,222,236),anchor='mm')
+        im.save(f'godot/sign/{k_}.png')
