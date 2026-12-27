@@ -9,6 +9,8 @@ def face(x,y,z,nx,ny):                                    # лицо стены:
     if s>0: v=HI26[:,ax]; m&=(v<c[ax]+.62)&(v>c[ax]-.2); i=np.flatnonzero(m); return (None,None) if not len(i) else (float(v[i].max()),GA26[i[v[i].argmax()]])
     v=LO26[:,ax]; m&=(v>c[ax]-.62)&(v<c[ax]+.2); i=np.flatnonzero(m); return (None,None) if not len(i) else (float(v[i].min()),GA26[i[v[i].argmin()]])
 STY={0:('creamtop','steelpaint'),1:('gold','black')}
+RZ26=[]
+def sorted_box26(ax,f,s,x,y,W): q=[0]*4; q[1-ax]=(x,y)[1-ax]-W/2; q[3-ax]=(x,y)[1-ax]+W/2; q[ax],q[2+ax]=sorted((f,f+s*.08)); return q
 def rozetka(x,y,z,nx,ny,t,kl):
     global G,nr
     f,g=face(x,y,z,nx,ny)
@@ -23,7 +25,7 @@ def rozetka(x,y,z,nx,ny,t,kl):
     else:
         for i in range(n): u=-W/2+.04+i*(W-.08)/(n-1); b(u-.026,z-.026,u+.026,z+.026,d,d+.002,'black' if not(t=='раб' and i>1 or t=='ава') else 'glow_green' if False else ('leaf' if t!='ава' else 'red'))
         if t=='вл': b(-W/2,z+H_/2-.012,W/2,z+H_/2,d,d+.03,'consgrey')
-    nr+=1; return True
+    RZ26.append((*sorted_box26(ax,f,s,x,y,W),z-H_/2,z+H_/2)); nr+=1; return True
 for q in EL26['sockets']:
     x,y,z0,t=q['x'],q['y'],q['z'],q['t']
     if OUT26 != (z0<-1 or z0>50): continue                # совет, портал, посетители: снаружи

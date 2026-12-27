@@ -9,7 +9,7 @@
 \newtcolorbox{dec}{colback=orange!8,colframe=orange!60!black,boxrule=0.5pt,arc=1mm}
 \begin{document}\begin{titlepage}\vspace*{35mm}{\sffamily\bfseries\fontsize{31}{38}\selectfont\raggedright\color{acc} Central Scientific System\par}\vspace{4mm}{\sffamily\bfseries\Large\raggedright Headquarters. Explanatory note with calculations and cost estimate\par}\vspace{3mm}{\large Rock, fire, heat, low-current systems, earthing, construction, price\par}\vspace{16mm}
 \begin{mainbox}The drawings show \emph{what} is built. This note explains \emph{why} it is built that way, whether it holds, whether people can get out in time, where the heat goes and how much it all costs. The project is fictional, the place is real.\end{mainbox}
-\vfill{\small Draft, rev. 3, 27.12.2026. Brief and decisions: I. S. (under review). Calculations and text: Claude (AI).}\end{titlepage}
+\vfill{\small Draft, rev. 4, 27.12.2026. Brief and decisions: I. S. (under review). Calculations and text: Claude (AI).}\end{titlepage}
 \tableofcontents\newpage
 \section{Summary}\begin{mainbox}
 \begin{itemize}
@@ -82,6 +82,8 @@ A column of smoke rises above the fire and draws in air on the way. The amount, 
 $Q_c$ is the heat going up (70\,\% of the fire power, kW) and $z$ is the clear height where people stand.
 @TS@
 The largest number sets the fan: we install \textbf{two of 80 000 m$^3$/h}, one of them spare. We extract only from the zone on fire; the other dampers are closed. The smoke goes through a separate fire-resistant duct into shaft V5: at 16 m$^2$ that is 1.4 m/s. Each stairwell gets 12 000 m$^3$/h of fresh air.
+
+\textbf{How it is laid.} In gallery 0.1 a fire-resistant duct of 1.25 × 1.02 m runs under the vault; the smoke moves at 17 m/s. Above the corridors of tiers −1 and −2 the smoke goes through a concrete channel, which lies above the service floor. At $x=186$ everything meets in smoke shaft V8 inside the rock and goes down to the fans in 9.2. Each has a 45 kW motor. There are 32 dampers: in the gallery, in the corridors and in the large rooms.
 §f_smoke|One zone is on fire: we extract there and blow into the stairs.|.92\linewidth§
 \subsection{Alarm and voice messages}
 \begin{itemize}
@@ -89,6 +91,7 @@ The largest number sets the fan: we install \textbf{two of 80 000 m$^3$/h}, one 
 \item about @MC@ red buttons at the exits and every 40 m in corridors;
 \item about @SP@ loudspeakers: a voice says what happened and where to go, in Russian, German and English;
 \item a panel in post 7.3, repeated in 12.1. The signal goes to the fire brigade by itself.
+\item 3D version 1.3 has 403 detectors, 629 loudspeakers and 88 red buttons. The galleries and the tunnel have a heat-sensing cable instead of detectors: it feels heat along its whole length.
 \end{itemize}
 What happens by itself: 0 s — voice and light; 5 s — gallery doors close, stair doors open; 10 s — pressure in the stairs and smoke extraction; then mist or gas. Gas is released only 30 s after the siren.
 \section{Where the heat goes}
@@ -115,7 +118,7 @@ That is two DN 250 pipes along the tunnel at 1.4 m/s. An ordinary 20 kW pump is 
 \item \textbf{Two rings} of optical fibre take different routes and enter both cable shafts.
 \item \textbf{Three separate networks:} security, building control, office. There are no direct wires between them; data goes through a gateway. WOPR receives readings but cannot switch anything on or off: a human decides.
 \item \textbf{Building control desk in 12.1:} pumps, fans, cooling, boards, diesels, water and oxygen sensors. Every important machine can also be started by hand from its own board.
-\item \textbf{Radio:} a radiating cable in the galleries and stairs, so that the radios of security, firefighters and ambulance crews work.
+\item \textbf{Radio:} a radiating cable in the galleries and the tunnel, and ceiling antennas in the corridors, so that the radios of security, firefighters and ambulance crews work. The cable is not laid in the stairs yet.
 \item \textbf{Power:} class 1, from the batteries of both energy centres.
 \end{itemize}
 §f_lv|Communication nodes and control desks.|.92\linewidth§
@@ -128,7 +131,8 @@ That is a lot. So we do not aim for a low resistance but for \textbf{the same vo
 \item \textbf{Lightning:} the council building, the mast and the telescope have protection class one, the strictest. Each is led down into a ring around the site, which two strips in the shafts connect to the mesh below.
 \item \textbf{At the entries} to the complex, cables from the surface pass through surge arresters.
 \item \textbf{WOPR} has its own clean bar, connected to the common one at a single point. So there are no loops to pick up interference.
-\item \textbf{Cold zone:} the floor and pipes drain static charge.
+\item \textbf{Cold zone:} the floor and pipes drain static charge. Plates hang by the doors: touch one and your charge is gone.
+\item \textbf{Where it is in 3D:} a steel strip along the galleries and the tunnel, 19 copper bars in the technical rooms, down conductors in both cable shafts, 24 wells with rods at the council building, stairs, mast, telescope and portal.
 \end{itemize}
 \section{How we build}
 \subsection{Open or closed}
@@ -148,7 +152,7 @@ For each load the tunnel, gates, doors and turns were checked. The longest load 
 \begin{equation}L_{\max}=\min_{\theta}\left(\frac{a}{\sin\theta}+\frac{c}{\cos\theta}-b\left(\tan\theta+\cot\theta\right)\right)\end{equation}
 Example: a diesel 2.6 m wide turns from an 8 m gallery into a 3 m opening. The limit is 9.1 m and the diesel is 8.6 m long. It turns, but with only half a metre to spare.
 @TF@
-\textbf{Result:} of 13 kinds of load, 8 fit at once and 5 do not. The rooms stayed the same. Doors, one passage and the tanks themselves were changed; this is already in plans rev. 14 and in 3D version 1.2:
+\textbf{Result:} of 13 kinds of load, 8 fit at once and 5 do not. The rooms stayed the same. Doors, one passage and the tanks themselves were changed; this is already in plans rev. 15 and in 3D version 1.2:
 \begin{itemize}
 \item doors of diesel rooms 8.3 and 8.7 on the gallery 0.1 side: were 3.0 × 3.0, now 3.6 × 3.3 m. The leaves used every day are 2.35 m high, and the panel above them is taken off only to replace a diesel;
 \item doors of fuel rooms 8.4 and 8.8 on the gallery 0.1 side: were 1.4 × 2.2, now 3.0 × 3.0 m, the top is also removable;
@@ -196,6 +200,7 @@ People cost the most: security and staff make up @PC@\,\% of the spending.
 \item The vaults are calculated with simple formulas. A 3D model with cracks is needed.
 \item The evacuation is calculated without pushing or panic.
 \item The prices of the systems are lump sums. After the 3D electrical work I will count cables and boards piece by piece.
+\item The stairs have no radio cable, and the long routes to an exit are left as they are for now (decided 27.12).
 \item Version 2 with the road to Ufem Stock is not in the estimate.
 \end{itemize}
 \textbf{Before real construction} all of this must be recalculated and signed by local engineers.

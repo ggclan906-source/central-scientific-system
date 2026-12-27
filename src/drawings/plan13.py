@@ -1,4 +1,4 @@
-"""CSS — подземный комплекс, ред. 14: поэтажные планы ярусов −3/−2/−1, разрезы, ведомость. Комплект А3, эскиз."""
+"""CSS — подземный комплекс, ред. 15: поэтажные планы ярусов −3/−2/−1, разрезы, ведомость. Комплект А3, эскиз."""
 import math
 import matplotlib
 matplotlib.use('Agg')
@@ -28,7 +28,7 @@ def frame(title, sheet_no, scale_txt):
     for yy in (15, 25, 32): ax.plot([x0, x0 + 185], [y0 + yy] * 2, lw=0.4, color='k')
     for xx in (120, 150): ax.plot([x0 + xx] * 2, [y0, y0 + 25], lw=0.4, color='k')
     ax.text(x0 + 3, y0 + 35.5, 'Central Scientific System (CSS) · Штаб-квартира, Хасли (вымышленный проект)', fontsize=7.2, va='center')
-    ax.text(x0 + 3, y0 + 28.5, 'Подземный комплекс. Комплект CSS-HQ-AR-001, ред. 14', fontsize=7.2, va='center')
+    ax.text(x0 + 3, y0 + 28.5, 'Подземный комплекс. Комплект CSS-HQ-AR-001, ред. 15', fontsize=7.2, va='center')
     ax.text(x0 + 3, y0 + 20, title, fontsize=8.6, va='center', weight='bold')
     ax.text(x0 + 3, y0 + 11.8, f'Масштаб {scale_txt}', fontsize=6.6, va='center')
     ax.text(x0 + 3, y0 + 7.2, 'Задание, правки, утверждает: И. С. (на согласовании)', fontsize=5.6, va='center'); ax.text(x0 + 3, y0 + 4.4, 'Расчёты и программа: Claude (ИИ). Чертёж построен программой plan13.py', fontsize=5.6, va='center'); ax.text(x0 + 3, y0 + 1.7, f'Совместная разработка · {DATE}', fontsize=5.6, va='center')

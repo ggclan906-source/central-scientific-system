@@ -161,6 +161,7 @@ box(px-1.2,50.5,zy-.6,px,56.0,4.4,'concrete',.05,solid=True); box(px-1.2,64.0,zy
 for y in (50.2,69.2): box(px-.6,y,zy-1.5,px+21,y+.6,4.4,'concrete',.03,solid=True); box(px-.6,y-.1,4.4,px+21.1,y+.7,4.6,'concrete',.02,solid=True)
 XF.append(Matrix.Identity(4)); px=PXM
 bx_=np.arange(px-.1,px+26.1,1.3); by_=np.linspace(50.7,69.3,15); BX,BY=np.meshgrid(bx_,by_); BZ=HI(np.c_[BY.ravel(),BX.ravel()]).reshape(BX.shape); BZ=np.maximum(BZ+.06,3.5+DZP+.25*np.sin(BX*.7)*np.sin(BY*.5)-np.clip(BX-(px+20),0,9)*1.2); grid(bx_,by_,BZ,'TERR__berm',True); XF.pop(); px=-600.0; G='portal'
+BZP=(by_.copy(),bx_.copy(),BZ.copy())
 for i_ in range(40):
     q0,q1=math.pi*i_/40,math.pi*(i_+1)/40; Q=[(60-4.05*math.cos(q),-6.0+3.36+2.02*math.sin(q)) for q in (q0,q1)]
     for xx in (-583.52,-583.95): f=[(xx,Q[0][0],Q[0][1]),(xx,Q[1][0],Q[1][1]),(xx,Q[1][0],1.15),(xx,Q[0][0],1.15)]; poly(f,'concrete'); poly(f[::-1],'concrete')
@@ -277,6 +278,11 @@ cyl(T0,56.35,2.9,.10,30,'pipered',20,'X'); [cyl(T0,63.75-q*.07,3.12,.022,30,('bl
 [box(T0+k*10+5-.03,y,.5,T0+k*10+5+.03,y+s_*.03,.7,'glow_warm') for k in range(3) for y,s_ in ((56.06,1),(63.94,-1))]
 sign(-15,56.07,1.9,.46,.2,180,'exit',1.4); with_=None
 with at(-15,63.93,0): box(-.4,-.22,.8,.4,0,1.7,'pipered',.012); sign(0,-.23,1.35,.44,.3,0,'hydrant',.3)
+polosa(T0,56.168,T1,56.168,3.34); polosa(T0,63.832,T1,63.832,3.34)
+rod((T0,60.30,5.05),(T1,60.30,5.05),.011,'red',8); rod((T0,60.46,4.97),(T1,60.46,4.97),.016,'black',10); [box(x-.012,60.0,5.062,x+.012,60.49,5.072,'galv') for x in np.arange(T0+3,T1,6)]
+for x in (T0+7.5,T0+22.5):
+    with at(x,56.06,2.2,180): box(-.13,-.13,-.085,.13,0,.085,'creamtop',.012); box(-.11,-.134,-.065,.11,-.128,.065,'black')
+knopka((-14.2,63.94,1.40,0,'TUN')); G='TUN'
 TUNL=LIGHTS[lg:]; del LIGHTS[lg:]; TUNS=SIGNS[ns:]; del SIGNS[ns:]
 # ================================================================ лес, камни, дома в долине (точки для MultiMesh)
 D8='/home/claude/tsns/geo/bld/'; import rasterio
@@ -312,7 +318,7 @@ bpy.ops.export_scene.gltf(filepath='raw/out.glb',export_format='GLB',export_appl
 # ---------- карты для травы: высота (2 м) и где расти (0,5 м)
 import cv2
 X0,Y0,NX,NY=-900,-330,1460,800
-hx_=np.arange(X0,X0+NX+.1,1.0); hy_=np.arange(Y0,Y0+NY+.1,1.0); HX,HY=np.meshgrid(hx_,hy_); HH=HI(np.c_[HY.ravel(),HX.ravel()]).reshape(HX.shape).astype('<f4'); open('godot/hmap.bin','wb').write(HH.tobytes())
+hx_=np.arange(X0,X0+NX+.1,1.0); hy_=np.arange(Y0,Y0+NY+.1,1.0); HX,HY=np.meshgrid(hx_,hy_); HH=HI(np.c_[HY.ravel(),HX.ravel()]).reshape(HX.shape).astype('<f4'); _ii=RegularGridInterpolator(BZP[:2],BZP[2],bounds_error=False,fill_value=-1e9)(np.c_[HY.ravel(),HX.ravel()]).reshape(HH.shape); HH=np.maximum(HH,_ii).astype('<f4'); open('godot/hmap.bin','wb').write(HH.tobytes())      # трава растёт по насыпи над порталом, а не под ней
 k5=2; M5=np.full((NY*k5,NX*k5),255,'u1'); px=lambda x,y: (int(round((x-X0)*k5)),int(round((y-Y0)*k5)))
 gy_,gx_=np.gradient(HH); sl=1/np.sqrt(1+gx_**2+gy_**2); sl=cv2.resize(sl.astype('f4'),(NX*k5,NY*k5)); M5[sl<.74]=0
 mn=cv2.imread('maskn_src.png')[...,::-1]; cx_=(np.arange(NX*k5)+.5)/k5+X0; cy_=(np.arange(NY*k5)+.5)/k5+Y0; CX,CY=np.meshgrid(cx_,cy_); ex=1771.725+CX*0.94551858+CY*0.32556815; ey=1175.670-CX*0.32556815+CY*0.94551858; u_=np.clip(((ex-1000)/2000*2048),0,2047).astype('f4'); v_=np.clip(((2000-ey)/2000*2048),0,2047).astype('f4'); mm=cv2.remap(mn,u_,v_,cv2.INTER_LINEAR)
@@ -325,6 +331,7 @@ poly_=np.array([px(*q) for q in L9.FC21]); la=np.zeros_like(M5); cv2.fillPoly(la
 for q_,hw_,cl_,pv_ in L9.RD: cv2.polylines(M5,[np.array([px(*p[:2]) for p in q_])],False,0,max(2,int(round((2*hw_+1.0)*k5))))
 for a_ in [(x0,y0,x1,y1) for x0,y0,x1,y1,z,b in PL if (x0,y0) in ((60,24),(-703,45.5),(-745,80))]: cv2.rectangle(M5,px(a_[0]+.5,a_[1]+.5),px(a_[2]-.5,a_[3]-.5),0,-1)
 for q_ in STAIRS: cv2.rectangle(M5,px(q_[0]-.6,q_[1]-.6),px(q_[2]+.6,q_[3]+.6),0,-1)                 # в шахтах лестниц трава не растёт
+cv2.rectangle(M5,px(-662.6,50.2),px(-634.6,69.8),0,-1); cv2.rectangle(M5,px(-659.6,52.4),px(-638.4,67.6),255,-1)
 nn=0
 for g_,m_,s_,k_,Q_ in PRIM:
     if g_.startswith(('TERR','TUN','ROADS','TREE')): continue

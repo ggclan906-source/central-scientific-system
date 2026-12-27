@@ -508,7 +508,7 @@ func sluzh():
 	for q in [[0, 12.0, 24.0, 16.0, 208.0], [1, 6.0, 152.8, 16.0, 154.5]]:
 		var L = m.LAD.lad[q[0]]; m.set_low(false); m.player.position = Vector3(float(L.bx) - .9, float(q[1]) + .05, -62); m.player.velocity = Vector3.ZERO; await wait(20); m.use_ladder(q[0]); await wait(400)
 		ck(absf(m.player.position.y - float(L.z1)) < .12 and m.low, "залез, лестница %d" % q[0])
-		ck(await go(q[3], 62, 9000), "ползком на запад"); ck(m.low, "пригнулся"); ck(await go(float(L.ex), 62, 9000), "обратно к люку")
+		ck(await go(float(L.ex), 62.4, 9000) and await go(q[3], 62.4, 9000), "ползком на запад"); ck(m.low, "пригнулся"); ck(await go(float(L.ex), 62, 9000), "обратно к люку")
 		m.use_ladder(q[0]); await wait(400); ck(absf(m.player.position.y - float(q[1])) < .12, "спустился"); await go(float(L.bx) - 1.5, 62, 300); ck(not m.low, "встал в полный рост")
 	m.player.position = Vector3(201.0, 15.56, -62); m.player.velocity = Vector3.ZERO; await wait(30)
 	m.player.position = Vector3(203.6, 15.56, -62); await wait(20); ck(await go(208, 62, 2000), "ползком на восток")
@@ -523,7 +523,7 @@ func s22():                                                # шахты Т1 и �
 			if k == 2 or k == 4:
 				if q[0] == "Т2": ck(await go(75.6, 48.85, 1500), "Т2 вход в лаз %d" % k)
 				ck(await go(q[4], 50.5, 2000) and await go(q[4], 59.3, 4000), "%s лаз %d до служебного этажа" % [q[0], k])
-				ck(await go(q[4], 62.0, 2000), "%s спуск в служебный этаж %d" % [q[0], k]); ck(m.low, "пригнулся"); ck(await go(q[4] + 6, 62.0, 3000), "ползком дальше")
+				ck(await go(q[4], 62.0, 2000), "%s спуск в служебный этаж %d" % [q[0], k]); ck(m.low, "пригнулся"); ck(await go(q[4] + 6, 62.4, 3000), "ползком дальше")
 				ck(await go(q[4], 62.0, 3000) and await go(q[4], 59.3, 2500), "%s обратно в лаз %d" % [q[0], k])
 	m.set_low(false)
 	for q in [["Т1 дверь", [138.5, 45.15, 0.0], "sT1", [141.6, 45.1]], ["Т2 проход", [75.5, 52.0, 0.0], "c26t", [75.5, 49.0]], ["Т2 дверь −3", [75.5, 48.85, 0.0], "sT2", [73.2, 48.8]], ["Т2 дверь −2", [76.3, 48.85, 6.0], "sT2b", [73.2, 48.8]], ["душевая", [115.45, 48.9, 6.0], "q714a", [115.3, 46.0]]]:

@@ -447,4 +447,17 @@ for f_ in ('el_signs.json','el_signs_o.json'):
         elif kd=='room': im,d=new(k_,300,CR_); d.rectangle([0,0,im.width,22],fill=(31,58,95)); d.text((26,110),t[0],font=fit(d,t[0],im.width-52,110),fill=DK_,anchor='lm'); d.text((26,218),t[1],font=fit(d,t[1],im.width-52,54,False),fill=DK_,anchor='lm')
         elif kd=='hv': im,d=new(k_,160,(250,205,40,255)); d.text((im.width/2,82),t[0],font=fit(d,t[0],im.width-50,96),fill=(20,20,20),anchor='mm')
         elif kd=='big': im,d=new(k_,240,(31,58,95,255)); d.text((im.width/2,84),t[0],font=fit(d,t[0],im.width-50,110),fill=(255,255,255),anchor='mm'); d.text((im.width/2,186),t[1],font=fit(d,t[1],im.width-50,60,False),fill=(214,222,236),anchor='mm')
+        elif kd=='mcp': im,d=new(k_,200,(200,30,28,255) if t[0]=='ПОЖАР' else (235,130,20,255)); W=im.width; d.rectangle([W*.2,60,W*.8,150],fill=(245,245,240)); d.ellipse([W/2-26,79,W/2+26,131],fill=(20,20,20)); d.text((W/2,31),t[0],font=fit(d,t[0],W-16,44),fill=(255,255,255),anchor='mm'); d.text((W/2,174),'НАЖАТЬ',font=fit(d,'НАЖАТЬ',W-24,34),fill=(255,255,255),anchor='mm')
+        elif kd=='gnd':
+            im,d=new(k_,220,(250,250,244,255)); d.rectangle([0,0,im.width-1,219],outline=(20,130,60),width=9); c=110
+            d.line([(c,30),(c,105)],fill=(20,130,60),width=11); [d.line([(c-w_,y_),(c+w_,y_)],fill=(20,130,60),width=11) for w_,y_ in ((62,108),(40,138),(18,168))]
+            d.text((205,82),t[0],font=fit(d,t[0],im.width-225,84),fill=DK_,anchor='lm'); d.text((205,160),t[1],font=fit(d,t[1],im.width-225,44,False),fill=DK_,anchor='lm')
+        elif kd=='red': im,d=new(k_,220,RD_); d.text((im.width/2,78),t[0],font=fit(d,t[0],im.width-40,96),fill=(255,255,255),anchor='mm'); d.text((im.width/2,168),t[1],font=fit(d,t[1],im.width-40,52,False),fill=(255,232,224),anchor='mm')
+        elif kd=='fp':                                     # экран пожарного пульта: ярусы и зоны
+            im,d=new(k_,420,(12,18,22,255)); W=im.width; d.text((20,34),'ПОЖАР  0     НЕИСПРАВНОСТЬ  0',font=fit(d,'ПОЖАР  0     НЕИСПРАВНОСТЬ  0',W-40,40),fill=(130,235,150),anchor='lm')
+            for r_,(n_,q_) in enumerate((('С',6),('−1',14),('−2',11),('−3',18))):
+                y_=92+r_*80; d.text((20,y_+26),n_,font=F(38),fill=(235,235,225),anchor='lm'); w_=(W-110)/q_; [d.rectangle([92+j*w_,y_,92+j*w_+w_-7,y_+52],fill=(36,110,66),outline=(120,220,150),width=2) for j in range(q_)]
+        elif kd=='rack':                                   # лицо узла связи: ряды огоньков
+            im,d=new(k_,420,(16,18,22,255)); W=im.width; rnd=__import__('random').Random(5)
+            for r_ in range(7): d.rectangle([14,14+r_*58,W-14,60+r_*58],fill=(34,38,46)); [d.ellipse([30+c_*22,30+r_*58,40+c_*22,40+r_*58],fill=rnd.choice(((90,230,120),(90,230,120),(250,180,60),(60,70,80)))) for c_ in range(int((W-60)/22))]
         im.save(f'godot/sign/{k_}.png')
