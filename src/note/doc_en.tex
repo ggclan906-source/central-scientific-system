@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=20mm,bottom=20mm]{geometry}\usepackage{fontspec}
+\setmainfont{DejaVu Serif}\setsansfont{DejaVu Sans}\setmonofont{DejaVu Sans Mono}
+\usepackage{amsmath,amssymb,booktabs,array,enumitem,xcolor,tcolorbox,titlesec,fancyhdr,graphicx,float,longtable}
+\usepackage{xurl}\usepackage[hidelinks]{hyperref}\usepackage{polyglossia}\setmainlanguage{english}
+\definecolor{acc}{HTML}{1F3A6E}\titleformat{\section}{\sffamily\bfseries\Large\color{acc}}{\thesection}{0.8em}{}\titleformat{\subsection}{\sffamily\bfseries\large\color{acc}}{\thesubsection}{0.8em}{}
+\setlist{itemsep=2pt,topsep=3pt}\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily CSS headquarters: explanatory note}\fancyhead[R]{\small\thepage}\setlength{\headheight}{15pt}\emergencystretch=3em\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\newtcolorbox{mainbox}{colback=acc!6,colframe=acc!40,boxrule=0.5pt,arc=1mm}
+\newtcolorbox{dec}{colback=orange!8,colframe=orange!60!black,boxrule=0.5pt,arc=1mm}
+\begin{document}\begin{titlepage}\vspace*{35mm}{\sffamily\bfseries\fontsize{31}{38}\selectfont\raggedright\color{acc} Central Scientific System\par}\vspace{4mm}{\sffamily\bfseries\Large\raggedright Headquarters. Explanatory note with calculations and cost estimate\par}\vspace{3mm}{\large Rock, fire, heat, low-current systems, earthing, construction, price\par}\vspace{16mm}
+\begin{mainbox}The drawings show \emph{what} is built. This note explains \emph{why} it is built that way, whether it holds, whether people can get out in time, where the heat goes and how much it all costs. The project is fictional, the place is real.\end{mainbox}
+\vfill{\small Draft, rev. 2, 27.12.2026. Brief and decisions: I. S. (under review). Calculations and text: Claude (AI).}\end{titlepage}
+\tableofcontents\newpage
+\section{Summary}\begin{mainbox}
+\begin{itemize}
+\item \textbf{The rock is suitable} if the survey confirms gneiss of medium quality. Rock bolts and sprayed concrete hold the vaults.
+\item \textbf{The three tiers cannot be cut as three separate floors}: there is too little rock between them. We excavate the middle as one large cavern and build a concrete frame inside. The rooms keep their size.
+\item \textbf{Everyone reaches a stair in about @TT@ minutes}, including the alarm and getting ready. But in seven places the route is 50 m or longer, and that has to be fixed.
+\item \textbf{We build underground, inside the mountain.} Large equipment comes in before the finishes. Of 13 kinds of load, 5 do not fit yet; the changes are in section 8.
+\item \textbf{The heat, @HT@ kW,} goes by water to coolers at the portal. In winter it can heat homes.
+\item \textbf{The headquarters cost about CHF @HQ@ million}, and WOPR with its cooling about @WT@ million more. Together roughly 1 billion. Accuracy: from $-30$ to $+50\,\%$.
+\end{itemize}\end{mainbox}
+\section{What the complex is}
+The underground part stands at 795 m above sea level and is reached by a 616 m tunnel. It has three tiers, 7 escape stairs, 2 lifts and 5 ventilation shafts to the surface. The usable area underground is @AR@ m$^2$. On the surface there are the Science Council building and the visitors' centre. There are 325 staff and 470 guards; the calculation allows for up to @NP@ people underground at once. The complex takes 1800 kW from the grid.
+
+It is underground because WOPR needs quiet, an even temperature and protection from radio interference, and because there is almost no flat land on the slope.
+\section{Rock and structure}
+\subsection{What rock it is}
+The complex stands in the crystalline rock of the Aar massif. Nearby, the power company KWO drilled an inclined shaft: 1015 m of gneiss, 3.1 m in diameter, up to 15 m a day [1]. Large underground machine halls also operate there [2]. So halls can be built in such rock. But nobody has checked the cracks at our exact spot, so I calculate three cases.
+\subsection{Rating the quality}
+The Norwegian Q method [3] reduces the state of the rock to one number:
+\begin{equation}Q=\frac{RQD}{J_n}\cdot\frac{J_r}{J_a}\cdot\frac{J_w}{SRF}\end{equation}
+where $RQD$ is the percentage of whole pieces in a core, $J_n$ is the number of crack systems, $J_r$ is their roughness, $J_a$ is the clay in them, $J_w$ is water and $SRF$ is stress. The larger $Q$, the better.
+
+The pressure the vault must hold (Barton's older formula):
+\begin{equation}P=\frac{200}{J_r}\,Q^{-1/3}\ \text{kPa}\end{equation}
+@TQ@
+In the normal case the vault carries about as much as @EQ@ m of rock. The values of $RQD$ and $J$ are my assumption until there is drilling.
+\subsection{Rock bolts}
+A rock bolt is a steel rod that pins the loose layer to the solid rock. Its length in the vault and in the wall:
+\begin{equation}L_{\text{vault}}=2+0.15\,\frac{B}{ESR},\qquad L_{\text{wall}}=2+0.15\,\frac{H}{ESR}\end{equation}
+where $B$ is the width of the hall, $H$ is its height and $ESR=0.8$ for underground structures with many people [3].
+@TB@
+Example: a 25 mm rod holds 245 kN. At 1.5 m spacing it serves 2.25 m$^2$, which gives 109 kPa. We need @PM@ kPa, so the margin is @SF@. In bad zones the spacing is 1.0 m. Over the bolts goes 12–15 cm of sprayed concrete with steel fibre, and in bad zones 20–25 cm with arch ribs.
+\subsection{Why there is one large cavern in the middle}
+The ceiling of gallery 0.1 is at 5.5 m and the floor of tier −2 is at 6.0 m: half a metre is left. Between tiers −2 and −1 there is about 2.5 m, with rooms 12 m wide. Blasted rock that thin would fall apart. Therefore:
+\begin{enumerate}
+\item the middle, where rooms stand above each other, is excavated from the top down as one cavern;
+\item inside we build concrete walls along the corridor lines and floors: a 25 cm slab on 70 cm beams;
+\item the vault holds the rock, while the floors stand on their own walls and do not touch the vault. A crack in the rock will not reach the floor.
+\end{enumerate}
+§f_sect|How it is held up. White: rooms from the plans; grey: excavated rock with concrete; red: rock bolts. Thicknesses and vaults are schematic.|§
+\subsection{Concrete vault}
+Hall 5 has the widest span, 28 m. If the vault rises 6 m, the radius of the arc is $R=(14^2+6^2)/(2\cdot 6)=19.3$ m. In bad rock the pressure is $p=130$ kPa and the force in the arc is
+\begin{equation}N=p\,R=0.13\cdot 19.3=2.5\ \text{MN per metre}\end{equation}
+At a thickness of 35 cm the stress is 7.2 MPa. Concrete C30/37 is designed for 20 MPa. This is for even pressure; uneven pressure and earthquakes are checked with separate software.
+\subsection{Rock between the halls}
+A pillar of rock carries its own load and half of the load above the halls next to it:
+@TP@
+The strength is taken for sound gneiss, 120 MPa, corrected for the shape of the pillar. The margin must be at least 1.5.
+\begin{dec}\textbf{Weak point:} between cryogenic station 3 and store 3.1 there is only 4 m of rock, and shaft V1 stands in it. The margin is 1.4. We make this pillar of reinforced concrete with through ties. Between archive 4 and passage s15 there is no rock at all, so a load-bearing concrete wall stands there. In complexes D1 and D2 the walls along the corridor are load-bearing too.\end{dec}
+\subsection{Water and earthquakes}
+Water is drained as shown in the water scheme: membrane, drainage, a DN 500 pipe to the portal. So water does not press on the concrete. Earthquakes are weaker underground than on the surface, but equipment, pipes and ceilings are fixed to withstand a jolt. The exact zone is taken from the SIA 261 map [4].
+\subsection{Radon}
+Gneiss gives off radon. In Switzerland no measures are needed up to 300 Bq/m$^3$ [5]. With normal ventilation the calculation gives about @RN@ Bq/m$^3$. If the air stands still, radon builds up, so after a ventilation stop we first air the rooms. Sensors are needed on tier −3 and at the rock water pipe.
+\section{Fire}
+\subsection{Can people get out in time}
+The program went through the plans and found the route to the nearest stair for every point. The stairwell is already safe: its walls resist fire for 90 minutes and it is kept at higher pressure. The time is
+\begin{equation}t=t_{\text{alarm}}+t_{\text{ready}}+\max\left(\frac{L}{v},\ \frac{N}{1.3\,(b-0.3)}+15\right)\end{equation}
+where the alarm and getting ready take 60 s each, $L$ is the route, $v=1.2$ m/s, $N$ is the number of people at one door, $b$ is its width in metres, and 15 s is for the first ones to arrive. In the second case one stair is closed.
+@TE@
+On tier −1 the time is set not by the route but by the queue at L2. The number of people is on the high side: the canteen and conference halls are full at the same time as the offices.
+§f_evac|Route to a stair. The darker, the farther. Red: more than 50 m.|.86\linewidth§
+\subsection{Where the route is too long}
+The Swiss rule: up to 50 m if there are two stairs and up to 35 m if there is one [6]. New rules are expected in 2027 [7]; the project will have to be checked against them.
+@TL@
+\subsection{The climb to the surface}
+The climb is 93–117 m, like a 35-storey building. A healthy person takes 9–10 minutes, a tired one 15–20. So the landings need benches every 15 m of height, and anyone who cannot climb waits in a waiting room with its own air. Lifts are not used in a fire.
+\subsection{Smoke}
+A column of smoke rises above the fire and draws in air on the way. The amount, in kg/s:
+\begin{equation}m=0.071\,Q_c^{1/3}z^{5/3}+0.0018\,Q_c\end{equation}
+$Q_c$ is the heat going up (70\,\% of the fire power, kW) and $z$ is the clear height where people stand.
+@TS@
+The largest number sets the fan: we install \textbf{two of 80 000 m$^3$/h}, one of them spare. We extract only from the zone on fire; the other dampers are closed. The smoke goes through a separate fire-resistant duct into shaft V5: at 16 m$^2$ that is 1.4 m/s. Each stairwell gets 12 000 m$^3$/h of fresh air.
+§f_smoke|One zone is on fire: we extract there and blow into the stairs.|.92\linewidth§
+\subsection{Alarm and voice messages}
+\begin{itemize}
+\item about @SM@ smoke detectors, plus air-sampling tubes in server rooms and archives;
+\item about @MC@ red buttons at the exits and every 40 m in corridors;
+\item about @SP@ loudspeakers: a voice says what happened and where to go, in Russian, German and English;
+\item a panel in post 7.3, repeated in 12.1. The signal goes to the fire brigade by itself.
+\end{itemize}
+What happens by itself: 0 s — voice and light; 5 s — gallery doors close, stair doors open; 10 s — pressure in the stairs and smoke extraction; then mist or gas. Gas is released only 30 s after the siren.
+\section{Where the heat goes}
+Almost all electricity turns into heat: @HI@ kW from equipment underground and @HP@ kW from people. In total \textbf{@HT@ kW}.
+§f_heat|The path of the heat.|§
+\textbf{Water.} With 6 °C of heating we need
+\begin{equation}G=\frac{P}{c\,\Delta T}=\frac{@HT@}{4.19\cdot 6}\approx @HF@\ \text{L/s}\end{equation}
+That is two DN 250 pipes along the tunnel at 1.4 m/s. An ordinary 20 kW pump is enough.
+
+\textbf{Air.} The coolers need about @HA@ m$^3$/h of air. So they stand at the portal in a room of their own: air enters through louvres in the walls and leaves through the roof. We install 6 of 350 kW; five are enough. In heat above 30 °C they are wetted with water.
+
+\textbf{In winter} the fresh air has to be heated, up to @WA@ kW in frost. Heat recovery reduces this to @WR@ kW. The rest can go to homes in the valley through a heat pump. Over a year that is several million kWh.
+\begin{dec}\textbf{Decided 27.12:} the coolers stand in a separate house at the portal, and the garage moves there too. The kiosk substation at the portal stays.\end{dec}
+\subsection{Portal yard}
+§f_portal|The new portal yard. Dashed line: fence.|.8\linewidth§
+\begin{itemize}
+\item \textbf{Cooler house,} 24 × 13.5 m, 6.5 m high. Its back is cut into the slope; about 930 m$^3$ is removed. At least 100 m$^2$ of louvres is needed: the air enters slowly, at 2 m/s, and makes little noise.
+\item \textbf{Noise.} The nearest house is 35 m away. With silencers on the roof the level there is about 36 dB(A), like a quiet room. The sound power of the fans is still my assumption, 90 dB(A) for all six.
+\item \textbf{Garage,} 18 × 15 m, the same size as before, now inside the fence. Its doors face the yard.
+\item \textbf{Power.} Normally the kiosk substation, 250 kVA, feeds the coolers. Without the grid they need about 30 kW, but the reserve line in the tunnel is already used by security and lighting. So we lay a second line like it. The pumps are below, in 9.1, and run from the energy centres.
+\end{itemize}
+\section{Low-current systems and control}
+\begin{itemize}
+\item \textbf{Two rings} of optical fibre take different routes and enter both cable shafts.
+\item \textbf{Three separate networks:} security, building control, office. There are no direct wires between them; data goes through a gateway. WOPR receives readings but cannot switch anything on or off: a human decides.
+\item \textbf{Building control desk in 12.1:} pumps, fans, cooling, boards, diesels, water and oxygen sensors. Every important machine can also be started by hand from its own board.
+\item \textbf{Radio:} a radiating cable in the galleries and stairs, so that the radios of security, firefighters and ambulance crews work.
+\item \textbf{Power:} class 1, from the batteries of both energy centres.
+\end{itemize}
+§f_lv|Communication nodes and control desks.|.92\linewidth§
+\section{Earthing and lightning}
+Rock conducts poorly, about 5000 Ω·m against 100 in ordinary soil. Even a mesh across the whole floor of tier −3 gives
+\begin{equation}R\approx\frac{\rho}{4}\sqrt{\frac{\pi}{A}}=\frac{5000}{4}\sqrt{\frac{3.14}{12\,100}}\approx 20\ \Omega\end{equation}
+That is a lot. So we do not aim for a low resistance but for \textbf{the same voltage on all metal}: reinforcement, pipes, trays, doors and boards are connected. Then in a fault there is no dangerous difference between two objects. A strip along the tunnel and rods in the damp rock at the portal lower the resistance further.
+§f_earth|Common earthing network.|.9\linewidth§
+\begin{itemize}
+\item \textbf{Lightning:} the council building, the mast and the telescope have protection class one, the strictest. Each is led down into a ring around the site, which two strips in the shafts connect to the mesh below.
+\item \textbf{At the entries} to the complex, cables from the surface pass through surge arresters.
+\item \textbf{WOPR} has its own clean bar, connected to the common one at a single point. So there are no loops to pick up interference.
+\item \textbf{Cold zone:} the floor and pipes drain static charge.
+\end{itemize}
+\section{How we build}
+\subsection{Open or closed}
+\textbf{Closed.} There is 80–100 m of rock above the halls; an open pit would be more than a hundred metres deep. Everything is taken out through the tunnel, by blasting, inside the mountain. Only the portal, the cooler house, the garage and the surface buildings are built in the open.
+
+The rock is not cut room by room but as large caverns at once. So there will be no cramped work where a machine is placed first and then walled in:
+\begin{enumerate}
+\item excavate the cavern, secure the vault, make the concrete and the floor;
+\item install the crane;
+\item bring the large equipment through the gates while there are no finishes or thin walls;
+\item build the inner walls, lay pipes and cables;
+\item do the finishes and carry in small items through ordinary doors.
+\end{enumerate}
+The gates stay for good: in 20–30 years every machine will have to be replaced. So the rule is: \textbf{everything large must fit into the finished complex}, not only during construction.
+\subsection{Will the equipment fit}
+For each load the tunnel, gates, doors and turns were checked. The longest load of width $b$ that can turn from passage $a$ into passage $c$:
+\begin{equation}L_{\max}=\min_{\theta}\left(\frac{a}{\sin\theta}+\frac{c}{\cos\theta}-b\left(\tan\theta+\cot\theta\right)\right)\end{equation}
+Example: a diesel 2.6 m wide turns from an 8 m gallery into a 3 m opening. The limit is 9.1 m and the diesel is 8.6 m long. It turns, but with only half a metre to spare.
+@TF@
+\textbf{Result:} of 13 kinds of load, 8 fit at once and 5 do not. We do not change the rooms for this; we change doors, one passage and the tanks themselves:
+\begin{itemize}
+\item doors of diesel rooms 8.3 and 8.7: were 3.0 × 3.0, become 3.6 × 3.6 m, the lobby 40 cm higher;
+\item doors of fuel rooms 8.4 and 8.8 on the gallery 0.1 side: were 1.4 × 2.2, become 3.0 × 3.0 m;
+\item store 3.1: passage s5 is widened from 3 to 5 m, gate 4.2 × 4.2 m. Three tanks of 5 m are replaced by six of 3.5 m;
+\item the fire and drinking water tanks in 9.3 are assembled on site from sheets, and the station door is widened to 2.4 m.
+\end{itemize}
+One mismatch was found: the inner tunnel gate is 4.5 m high in the plans but 3.7 m in the 3D model. A vehicle with a 3 m load takes 3.9 m, so the 3D gate will be raised to 4.5 m.
+\subsection{Order by year}
+§f_plan|Approximate order. About 9 years from start to launch.|§
+\begin{enumerate}
+\item Boreholes and a trial heading. If the rock is bad, we move the complex on paper while that is cheap.
+\item The tunnel from the portal: 616 m at 5 m a day, about 6 months.
+\item Shafts and stairs are drilled from the bottom up. The rock falls down and leaves through the tunnel, and the slope above is hardly touched.
+\item Large halls from the top down: vault, rock bolts, next layer.
+\end{enumerate}
+\textbf{Rock removal.} About @EX@ m$^3$ has to come out. Loose, that is @LO@ m$^3$, roughly @TR@ truck trips, or about 50 a day for 2.7 years. Good gneiss is crushed and used in our own concrete, which removes some of the trips. In 2012 a 600 000 m$^3$ landfill was discussed in Innertkirchen [8]. I have not checked whether it is open or has room.
+\section{Nature and permits}
+\begin{itemize}
+\item \textbf{Land.} The council and portal sites most likely lie outside the building zone. Then a special plan and the consent of the municipality and the canton are needed.
+\item \textbf{Forest} may not be cut without a permit; cleared forest is replanted.
+\item \textbf{Water.} We check that springs above do not run dry. Site water goes through a settling tank.
+\item \textbf{Noise and dust.} Blasting only by day, vibration sensors on the nearest houses.
+\item \textbf{Air.} The diesels run for a test once a month, with a filter. Helium is collected in the gasholder.
+\item \textbf{Environmental assessment.} The canton decides whether a full one is needed. With this volume I assume it is.
+\end{itemize}
+This is my list for a draft, not legal advice.
+\section{Operation and emergencies}
+@TA@
+
+\textbf{Checks:} every day — a round and water; every month — diesels, sensors, doors; every six months — an evacuation drill; every year — suppression, lifts, rock bolts and cracks; every 5 years — inspection of all vaults.
+\section{Cost estimate}
+The quantities are calculated from the plans. \textbf{The unit prices are my assumptions}, not contractors' offers. They are good enough to show the scale.
+{\footnotesize\begin{longtable}{p{74mm}p{58mm}r}\toprule\textbf{Item}&\textbf{How calculated}&\textbf{CHF million}\\\midrule\endhead @TC@
+\end{longtable}}
+\textbf{Headquarters without WOPR, CHF million:} works @CB@, design 12\,\% — @CD@, reserve 25\,\% — @CR@, tax 8.1\,\% — @CV@. Total \textbf{@HQ@}.
+
+\textbf{Cryogenic station and WOPR:} @CW@, with a 35\,\% reserve and tax \textbf{@WT@}. This is the least reliable figure: such chips are not on sale.
+§f_cost|What makes up about CHF @TO@ million.|.95\linewidth§
+\subsection{What it costs every year}
+@TY@
+People cost the most: security and staff make up @PC@\,\% of the spending.
+\section{What is not done yet}
+\begin{itemize}
+\item Nobody has drilled the rock; all its properties are assumptions.
+\item The vaults are calculated with simple formulas. A 3D model with cracks is needed.
+\item The evacuation is calculated without pushing or panic.
+\item The prices of the systems are lump sums. After the 3D electrical work I will count cables and boards piece by piece.
+\item Version 2 with the road to Ufem Stock is not in the estimate.
+\end{itemize}
+\textbf{Before real construction} all of this must be recalculated and signed by local engineers.
+\section*{Sources}\addcontentsline{toc}{section}{Sources}{\small\begin{enumerate}[label={[\arabic*]}]
+\item Plattform J, Kapf — Innertkirchen shaft: \url{https://www.plattformj.ch/artikel/123256/}
+\item Plattform J, new KWO halls, 08.08.2015: \url{https://www.plattformj.ch/artikel/133342/}
+\item NGI, Using the Q-system, 2025: \url{https://www.ngi.no}. The formulas for pressure and bolt length come from Barton's older work; they are not in the handbook itself.
+\item Earthquake zone map SIA 261: \url{https://opendata.swiss/en/dataset/erdbebenzonen-nach-der-baunorm-sia-261}
+\item BAG, radon measurement protocol for workplaces, 02.2026.
+\item City of Winterthur, leaflet on escape route lengths under VKF 16-15.
+\item Berner Fachhochschule, BSV 2026: \url{https://www.bfh.ch}
+\item Plattform J, 26.10.2012: \url{https://www.plattformj.ch/artikel/121381/}
+\end{enumerate}}
+\end{document}

@@ -1,0 +1,164 @@
+Скала|Rock
+хорошая|good
+обычная|normal
+плохая зона|bad zone
+, кПа|, kPa
+Зал ВОПР 1|WOPR hall 1
+Криостанция 3|Cryogenic station 3
+Операционный зал 5 с кабельным этажом|Operations hall 5 with cable floor
+Дизельная 8.3|Diesel room 8.3
+Холодильная 9.1|Chiller room 9.1
+Галерея 0.1, горит машина|Gallery 0.1, vehicle fire
+Галерея 0.1|Gallery 0.1
+Д1 и Д2, между стенами|D1 and D2, between walls
+Где горит|Where the fire is
+Где|Where
+, м}|, m}
+Свод, |Vault, 
+Стена, |Wall, 
+комнаты 7.4–7.6 и зал 1|rooms 7.4–7.6 and hall 1
+ и | and 
+Между чем|Between
+Толщина, |Thickness, 
+Давит, МПа|Load, MPa
+Держит, МПа|Strength, MPa
+Запас|Margin
+Ярус|Tier
+Людей|People
+Самый длинный путь|Longest route
+До лестницы|To a stair
+Закрыта|Closed
+Тогда|Then
+ мин| min
+ м | m 
+Л1|L1
+Л2|L2
+Л3|L3
+Помещение|Room
+Путь, |Route, 
+Что предлагаю|Proposal
+3 Криостанция|3 Cryogenic station
+комнату ожидания не делаем (решено 27.12). У дверей спасательные маски, работают только обученные. Нужно согласие пожарной службы|no waiting room (decided 27.12). Escape masks at the doors, trained staff only. The fire authority has to agree
+5.1 Галерея посетителей|5.1 Visitors' gallery
+проход с20 сделать защищённым, как лестницу|make passage s20 protected, like a stairwell
+8.7 Дизельная Б|8.7 Diesel room B
+сдвинуть дверь или добавить вторую|move the door or add a second one
+5.3 Кабельный этаж|5.3 Cable floor
+добавить дверь в южной стене|add a door in the south wall
+1 Зал ВОПР|1 WOPR hall
+сдвинуть дверь к с13|move the door towards s13
+5.6 Отдых операторов|5.6 Operators' rest room
+сдвинуть дверь|move the door
+на границе, проверить после правки|on the limit, check after the changes
+Обычная комната|Ordinary room
+Архив 4|Archive 4
+Операционный зал 5|Operations hall 5
+Мощность|Power
+Без дыма до|Clear up to
+Дым, кг/с|Smoke, kg/s
+Вытяжка, м$^3$/ч|Extraction, m$^3$/h
+ МВт| MW
+ м&| m&
+ м\\| m\\
+Груз|Load
+Размер, |Size, 
+Самое узкое место|Tightest point
+Проходит|Fits
+Криостат ВОПР, лёжа|WOPR cryostat, lying
+ворота зала|hall gate
+ворота|gate
+Гелиевый ожижитель|Helium liquefier
+Гелиевые и азотные машины|Helium and nitrogen machines
+Трансформатор|Transformer
+Холодильная машина|Chiller
+поворот из 0.2, до 6,6 м|turn from 0.2, up to 6.6 m
+Вентиляционная камера 9.2|Ventilation room 9.2
+секции 2,4|sections 2.4
+Батареи, щиты, стойки|Batteries, boards, racks
+до 1,2|up to 1.2
+двери 1,4 и 2,4|doors 1.4 and 2.4
+дверь|door
+Столы, экран зала, мебель|Tables, hall screen, furniture
+части до 2,4|parts up to 2.4
+лифт, door|lift, door
+лифт, дверь|lift, door
+, нужны 15 см на тележку|, 15 cm needed for the trolley
+Дизель 2,5 МВт|Diesel 2.5 MW
+Топливный бак 20 м$^3$|Fuel tank 20 m$^3$
+Большой бак азота|Large nitrogen tank
+Малый бак азота, гелия|Small nitrogen or helium tank
+Баки воды 9.3|Water tanks 9.3
+\textbf{нет}|\textbf{no}
+&да|&yes
+ да\\| yes\\
+Что случилось|What happened
+Что делаем|What we do
+Нет сети|No grid power
+батареи сразу, дизели через 15 с, топлива на 7 суток|batteries at once, diesels after 15 s, fuel for 7 days
+Пожар: тушение, дым, сигнализация|Fire: suppression, smoke, alarm
+Пожар|Fire
+голос, двери, дым наружу, тушение; люди на лестницы|voice, doors, smoke out, suppression; people to the stairs
+Утёк азот или гелий|Nitrogen or helium leak
+сирена, вытяжка по шахте В1, вход только с дыхательным аппаратом|siren, extraction through shaft V1, entry only with breathing apparatus
+Вода из скалы|Water from the rock
+насосы 2 $\times$ 100 л/с, запасной насос снаружи|pumps 2 $\times$ 100 L/s, spare pump outside
+Встал холод|Cooling stopped
+баки дают 10 минут; ВОПР сохраняет данные и останавливается сам|tanks give 10 minutes; WOPR saves its data and stops by itself
+Отказ охладителей|Coolers fail
+останавливаем ВОПР; пульты, охрану и связь держит вода из скалы|we stop WOPR; rock water keeps consoles, security and communications cool
+Землетрясение|Earthquake
+лифты встают, осмотр сводов, потом возврат людей|lifts stop, vaults are inspected, then people return
+Скала и бетон|Rock and concrete
+Бурение и разведка до начала работ|Drilling and survey before work starts
+8 скважин по 150 м, лаборатория|8 boreholes of 150 m, laboratory
+Стройплощадка, дороги, вентиляция стройки|Site, roads, construction ventilation
+10 \% от земляных работ|10 \% of excavation work
+Проходка залов и галерей|Excavation of halls and galleries
+Въездной тоннель 616 м|Access tunnel 616 m
+Шахты и лестничные стволы|Shafts and stairwells
+Анкеры и набрызг-бетон|Rock bolts and sprayed concrete
+Плёнка, дренаж, цемент в трещины|Membrane, drainage, grouting
+Бетон обделки, стен и перекрытий|Concrete for lining, walls and floors
+м$^3$|m$^3$
+м$^2$|m$^2$
+Отделка и двери|Finishes and doors
+Ярус −3, техническая|Tier −3, technical
+Ярусы −2 и −1, классика|Tiers −2 and −1, classical
+Двери и ворота, 182 шт.|Doors and gates, 182 pcs
+ведомость дверей, лист 14|door schedule, sheet 14
+Мебель и пульты|Furniture and consoles
+допущение, без версии 2|assumption, without version 2
+допущение|assumption
+Наверху|On the surface
+Здание Научного совета|Science Council building
+Центр посетителей|Visitors' centre
+Телескоп, мачта, площадка, ограды, вышки|Telescope, mast, helipad, fences, towers
+Дом охладителей и гараж у портала|Cooler house and garage at the portal
+Земля и выкуп домов вокруг совета|Land and houses around the council
+Инженерные системы|Building systems
+Электрика: дизели 4 $\times$ 2,5 МВт, щиты, батареи, кабели|Electrical: diesels 4 $\times$ 2.5 MW, boards, batteries, cables
+Воздух|Air
+Вода и стоки|Water and sewage
+Холод и отвод тепла|Cooling and heat removal
+Слабые токи и охрана|Low-current systems and security
+Лифты и электрокары|Lifts and electric carts
+Криостанция и ВОПР|Cryogenic station and WOPR
+Гелиевый и азотный холод, газгольдер|Helium and nitrogen cooling, gasholder
+Разработка сверхпроводящих чипов|Superconducting chip development
+чипов и 47 плат|chips and 47 boards
+за чип|per chip
+Криостаты, связь, обычные серверы, архив|Cryostats, links, ordinary servers, archive
+всего|total
+Что}|Item}
+Как считал|How calculated
+млн CHF|CHF million
+Охрана|Security
+Остальные сотрудники|Other staff
+Электричество|Electricity
+13 млн кВт·ч|13 million kWh
+Обслуживание и запчасти|Maintenance and spares
+2 \% от стройки и систем|2 \% of construction and systems
+ВОПР: ремонт, гелий|WOPR: repair, helium
+3 \% от цены ВОПР|3 \% of the WOPR price
+Всего в год|Total per year
+616 м |616 m 
