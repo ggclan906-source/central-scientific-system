@@ -1,0 +1,77 @@
+Science Council site: new perimeter
+Scale 1:770
+Surface. Set CSS-HQ-G-001, plots, draft
+Now all stairs and all ventilation shafts are inside the fence. The old fence from build 19 is dashed; it is removed.
+The council checkpoint moves here:\n5 m gate, wicket, post
+The path goes\nround the fence
+Fence 2.4 m, length 640 m, 22 cameras
+Every stair comes out inside the fence.\nThe outer wicket opens\nfrom inside without a key
+House
+Size, m²
+To fence, m
+What we do with it
+barn: buy and demolish
+half a house: buy both halves, guard rooms
+buy: site store and workshop
+buy: guards on duty, 24 hours
+Yellow houses are closer than 16 m to the fence. The big house in the west is further away and is left alone.
+Site of the visitors' building
+Scale 1:500
+Anyone may come here. The gate is open by day and closed at night. There is no way from here into the underground complex.
+Hall\nand exhibition
+Press wing\n(new)
+Lecture hall, café\n(new)
+Portal yard\n(entry with passes only)
+gate and wicket
+service yard, staff entrance
+Fence 2 m, length 340 m, 11 cameras
+Visitors' building: plan and who goes where
+Scale 1:270
+Press rooms on the left, an exhibition for everyone in the middle, lecture hall and café at the back. The old 28 × 15 m hall stays; wings are added.
+P\nHall and exhibition\n420 m²\nmountain model, showcases, screens\ninformation desk
+P9\nSecurity
+P2 Press room\n10 workplaces
+P3\nInterviews
+corridor
+P1\nPublic relations\nconsultants
+P4\nFilming\nstudio
+P5\nMeeting\na staff member
+P6\nLecture hall\n70 seats, screen\npress conferences,\nfilm about the project
+passage
+P7\nCafé, 24 seats
+P8\nToilets
+entrance, scanner, bag lockers
+staff
+Who came
+Where they go
+Who meets them
+What is needed
+Anyone
+Hall P, café, film in P6
+Information desk staff
+Nothing. Open by day
+School, group
+Booking in advance
+Local journalist
+P2, P3, press conference in P6
+Consultants from P1
+Booking, press card
+YouTuber, blogger
+Studio P4, interview in P3
+Consultants from P1, an engineer in P5
+Booking, what will be filmed
+Well-known journalist
+Science Council building, S.7
+Public relations council, heads
+Invitation, checkpoint list
+Guest of the Science Council
+Meeting hall S.3
+Council members
+Decided
+Inside the council fence: the building, helipad, all stairs and shafts (sheet 1, new).
+No tours underground. Outsiders do not enter the underground complex.
+Rooms P1–P9 were built in build 19.
+Security
+Council checkpoint: two people round the clock. A guest is checked against the list and escorted to S.1.
+P9: one person while it is open. At night the site is watched by cameras.
+All cameras are shown at security post 7.3.

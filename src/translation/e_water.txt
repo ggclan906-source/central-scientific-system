@@ -1,0 +1,258 @@
+Water and sewage: how it all works
+Underground complex. Set CSS-HQ-W-001, water and sewage
+Section, not to scale. Water comes in through the tunnel and sewage goes out through it. Drinking water, fire water and sewage are never connected.
+rock
+Science Council building\n6 toilets, 4 basins, kitchen. Heats its own water
+7.12\ntoilets
+7.11 canteen\nand kitchen
+Subsidiaries\nD1 and D2
+7.16\ntoilets
+7.14 lockers,\nshower
+0.9\ntoilets
+0.10\ntoilets
+9.3 Water station
+Drinking\n2 × 22 m³
+Fire\n2 × 40 m³
+Filters,\nUV lamp
+Hot\n2 × 2 m³\n60 °C
+9.4 Sewage pump room
+Grease trap
+Receiving tank\n10 m³
+2 pumps:\nduty and\nspare
+Portal\nmeter, filter,\ncheck valve
+Innertkirchen\ntreatment plant\n(real)
+Municipal drinking\nwater network
+Sand trap,\noil sensor, stream
+tunnel, DN 80
+tunnel, DN 100, pressurised
+rock water, DN 500, flows to the portal by itself
+cold drinking water
+hot water and return
+fire water, ring
+sewage, gravity
+sewage, pressurised
+greasy kitchen waste
+clean rock water
+Tier −3: water and sewage
+Scale 1:710
+Both stations fit into former shelter 11: it was cancelled on 24.12 and stood empty. No other room is touched. A solid wall separates the stations; each has its own door.
+9.3\nwater
+9.4\nsewage
+To the portal: water DN 80, sewage DN 100,\nrock water DN 500
+Pipes run along the wall of gallery 0.2,\nbelow the air ducts
+9.1 and 9.2: chiller condensate goes\nto clean water. 8.x: fuel and oil\nnever enter the drains;\nthey have their own trays
+Point
+What is there
+Water, L/s
+Sewage, L/s
+Western toilets
+Eastern toilets
+Emergency shower and eyewash
+to tray
+Check by eye
+There are no water pipes above transformers, batteries, switchboards or the WOPR hall. All pipes between tiers run only in two vertical shafts, T1 and T2 (yellow, sheet 7).
+Toilets of tier −3 also drain by gravity: floor pipes slope 1.5 % to the pit in 9.4.
+Tier −2: water and sewage
+Scale 1:425
+Clean water lies in the service floor above K2. Sewage goes down: its pipe runs below the floor, under the ceiling of gallery 0.1, and drains to two risers by itself.
+7.14a\nshowers
+New room in the rock,\nseparate from the lockers
+Room
+WC
+Basins
+Urin.
+Shower
+Sink
+Dish.
+Toilets
+Guards' lockers and showers 7.14a
+Medical room
+Operators' rest room
+Shift snack bar
+Tier −1: water and sewage
+Scale 1:561
+Works the same way: clean water above corridor K1, sewage below the floor. Water for the council building is pumped up a 95 m borehole; its sewage comes down a second one.
+Two boreholes from T2\nto the Science Council building
+Greasy kitchen waste goes separately\nto grease trap 9.4. Otherwise grease\nwould block the shared pipe
+Canteen and kitchen
+Shift rest room
+Subsidiary
+Science Council building
+Rooms 9.3 and 9.4: what is inside
+Scale 1:120
+Former shelter 11 (30 × 16 m). The ceiling is raised from 4.0 to 5.4 m: there is only rock above, no rooms.
+1\nfire\n40 m³
+2\ndrinking\n22 m³
+17  rock water\npumps
+3  fire pumps:\nelectric, diesel, jockey
+4  drinking water pumps:\n2 duty, 1 spare
+6  filters and\nultraviolet lamp
+7  water mist
+8  pumps for the council
+10  table, water test
+11  grease trap\nclosed, 4 m³
+12  receiving tank\nin a pit, 10 m³\nbottom −3.0 m
+13  two pumps
+14\ncarbon\nfilter
+16  shower,\nbasin
+door 1.6 m → 0.2
+Item
+Data
+Fire tanks
+Drinking water tanks
+2 × 22 m³, Ø 2.8 m, stainless steel
+Fire pumps
+19 L/s each, 7 bar
+Drinking water pumps
+0.8 L/s each, 5 bar
+Hot water
+Treatment
+80 µm filter, UV
+High-pressure mist
+5 L/s, 100 bar, 9 m³ tank from the reserve
+Pumps for the council
+Control boards
+from two energy centres
+Water test
+once a week
+emptied once a month
+Receiving tank
+lasts 6 hours without pumps
+Sewage pumps
+Carbon filter
+no smell reaches 0.2
+Shower and basin
+for the technician after work
+Rock water pumps
+2 × 100 L/s, 15 kW, sump 12 m³
+Why it is so
+Fire water stands for years, so it has its own tanks. It cannot get into the drinking water: the tanks are filled through an air gap.
+There are two drinking tanks so that one can be washed while the other works. The water in them is renewed every day.
+Air pressure in 9.4 is lower than in the gallery: air flows in and the smell does not get out.
+Heat for hot water comes from chillers 9.1, which throw it away anyway. Electricity heats it up to 60 °C.
+Calculation and questions
+Scale —
+How much water a day
+Number
+Litres
+m³
+Staff, guards over 24 h, subsidiaries
+Lunches in the canteen
+Council guests
+Guards' showers
+Cleaning, air humidifying, reserve
+Fire reserve, one hour
+Sprinklers
+5 mm/min × 144 m² × 60 min
+Two fire hydrants
+2 × 200 L/min × 60 min
+Water mist
+300 L/min × 30 min
+Total (tanks 2 × 40 = 80 m³)
+Main pipes
+Flow, L/s
+Pipe
+Speed, m/s
+Cold water, all at once
+Supply through the tunnel
+Fire ring
+Sewage risers, whole complex
+Sewage pressure pipe
+Rock water
+up to 244
+slope 0.3 %
+Rock water, emergency pumps
+Rules used
+Water: DIN 1988-300, formula for administrative buildings.
+Sewage: EN 12056-2, Q = 0.7 · √ΣDU. WC 2.0, basin 0.5.
+Norms per person and the one-hour fire are my assumptions; a designer checks them.
+If something breaks
+No municipal water: the drinking tanks last a day of normal life. For drinking and cooking only, two weeks.
+No electricity: the pumps run on batteries, and after 15 seconds the diesels start.
+A sewage pump fails: the spare starts by itself. If both fail, the tank takes 6 more hours.
+A pipe bursts: a floor sensor closes the valve of its tier. In the tunnel the water runs to the portal by itself.
+Fire tanks run low: the DN 80 supply opens fully and adds 5 L/s.
+Where the sewage goes
+To the real Innertkirchen treatment plant. It is designed for 1750 residents; 875 were connected (2018 data, Plattform J).
+Our 41 m³ a day equals about 200–250 residents. There is room, but an agreement with the municipality is needed.
+From the portal the sewage flows down by itself, without a pump.
+Rock water is clean and must not be mixed with sewage: it goes to a sand trap and a stream. This needs a permit from the canton.
+What I do not know yet
+How much water the rock gives at this very place. Only exploratory boreholes will tell (sheet 8).
+Whether the municipality has enough water and pressure. That is why we have our own tanks and pumps.
+The visitors' building stands below by the road. It has its own supply and drain, not connected to the complex.
+Fire water for the council building will be calculated separately, with its site.
+What you decide
+Shelter 11 given to stations 9.3 and 9.4: decided 26.12.
+Check on paper: vertical shafts T1 and T2 (sheet 7), showers 7.14a (sheet 7), rock water drainage (sheet 8).
+Vertical shafts T1 and T2, showers 7.14a
+Scale 1:100 and schematic
+All pipes pass between tiers only here. Both shafts are cut in empty rock; no room gets smaller. Each can be entered from below and crawled into from the service floors.
+Tier −3\ngallery 0.4
+Tier −2\ntoilets 7.16
+Tier −1\ncanteen 7.11
+crawlway → service floor K2
+crawlway → service floor K1
+East, 3.0 × 1.7 m, next to ventilation shaft V6.\n1 cold, 2 hot, 3 hot return, 4 fire,\n5 sewage DN 150, 6 greasy kitchen waste.
+Tier −3\npassage s26
+Tier −2\nhall 6
+Tier −1\nlift hall 2.1
+West, 3.1 × 1.9 m, by the lifts, right below the council building.\n1 cold, 2 hot, 3 hot return, 4 fire, 5 sewage DN 100,\n6 and 7 council water and sewage, further up through boreholes.
+How to service it
+On tier −3 there is an ordinary door (orange). T2 has a second door on tier −2.
+A crawlway leads to the shaft from service floors K1 and K2, with a 0.8 × 1.0 m hatch.
+Inside: a ladder, grating platforms every 3 m, light and a socket.
+Every pipe has its own valve on every tier. If one tier fails, the others work.
+At the bottom: a water sensor and a drain; a leak goes to 9.4.
+Doors and hatches withstand fire for 90 minutes, so smoke cannot rise through the shaft.
+Shaft V6 has its own hatch from T1. Shaft V7 has a door from gallery 0.6. Ducts from the shafts to the service floors run in the same crawlways.
+Showers 7.14a, 6.5 × 5.3 m, a new room
+shower
+drying
+benches,\nhooks
+2 basins,\nmirror
+door from lockers 7.14
+Two zones: changing first, cubicles behind the wall.\nExhaust 400 m³/h, floor slopes to the drains.
+Rock water: waterproofing and drainage
+Yes, there is water in this rock, and there may be a lot of it. So the complex does not hold it back with walls but collects it and leads it to the portal.
+room or gallery
+Layer
+Why
+Cement in the cracks
+injected before excavation, stops most of the water
+Sprayed concrete 15–25 cm
+holds the rock
+Drainage mat
+water runs down it and does not press on the wall
+Membrane 2–3 mm
+keeps water out
+Concrete wall 30 cm
+this is what you see in the rooms
+Side pipes DN 200
+collect the water, flushing hatch every 50 m
+Main pipe DN 500
+carries 244 L/s, flows to the portal by itself
+What is known about this place
+Our point lies in the Innertkirchen crystalline zone: old gneiss, heavily fractured in places.
+The Grimsel tunnel report (2024) says: noticeable inflows, up to 200 L/s, were found only in this zone and the neighbouring Erstfeld zone. They change with the seasons.
+At first I took 2 L/s and a DN 250 pipe. That is not enough. Now the main pipe is DN 500 and can carry even 200 L/s.
+What we do before construction
+Drill 5–6 exploratory boreholes and watch the water for a year.
+A large fracture is bypassed or sealed with cement. Goal: no more than 10 L/s gets inside.
+Watch the springs at nearby houses: the tunnel may take their water. If a spring dries up, the house gets water from our network.
+If water gets in anyway
+Floor sensors in every room of tier −3. The floor slopes to the drains.
+Separate rock water pumps stand in 9.3 (drawing at lower left). There are two, 100 L/s and 15 kW each. Together they take all 200 L/s.
+They start by themselves if water rises in the sump. Fed from both energy centres and the diesels.
+If this fails too, a portable pump is connected from outside.
+Removable 30 cm barriers lie at the entrances to the WOPR hall, archive and switch rooms: they are fitted if there is water in the gallery.
+Emergency pumps: when the main pipe is blocked or cannot cope
+pump
+to the portal,\nDN 400 pipe
+gate valve
+main pipe below the floor
+room 9.3
+check\nvalve
+sump\n12 m³
+grating
+Rock water never touches sewage: at the portal there is a sand trap, an oil sensor and a stream.

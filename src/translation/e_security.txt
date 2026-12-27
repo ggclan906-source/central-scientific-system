@@ -1,0 +1,84 @@
+Guard posts: surface
+Scale: schematic
+Underground complex. Set CSS-HQ-S-001, security
+Joint work · 26.12.2026
+of 3
+Science Council site: 25 special posts, 6 ordinary ones inside the building
+Science Council\nbuilding
+Helicopter
+Portal: 10 special. Visitors' centre: 5 ordinary. Garage: 2 ordinary
+Car park
+Garage
+Tunnel
+Special post: vest, radio, spray, baton, 9 mm pistol
+Watchtower: the same
+Ordinary post: vest, radio, spray, baton
+Tier response pair: goes to an alarm, posts stay in place
+Response group, 6 people: heavy vests, shields, 2 launchers with rubber shot
+Central post 7.3 and armoury 7.20
+Patrol route
+O1  council checkpoint: 6 people, on both sides of the gate
+V1–V4  corner watchtowers
+O2–O9  fence patrol, 8 sections of about 60 m, with all the stairs
+O10  helipad, two people: order and debris
+O11  main entrance, O12  back entrance, O13  car park, O14  stair L2
+O15  tunnel entrance, 3 on each side
+O16  checkpoint, 2 on each side
+P10  tunnel: two patrols, each on its own half
+Guard posts: three underground tiers
+P11  vestibule: desk, screening, lifts
+P12–P14  K1 patrols    P15  comms, ciphers
+P16  gallery    P17  foundation    P18  D1 and D2
+P19–P21  K2 patrols    P22  hall 5, two people
+P23  council    P24  above hall 1    P25  server room
+P26–P28  0.1 patrols    P29–P31  0.6 and 0.2 patrols
+P32, P33  galleries 0.8 and 0.4    P34  machine hall
+P35  cryogenic plant    P36  archive    P37  tunnel
+Armoury 7.20, response group 7.21, staffing
+Scale 1:100
+7.20 issue
+7.20 store
+7.21 response group, 6 people
+pistols, 50 places
+ammunition
+shot, 2
+6\nvests
+4 shields
+cleaning
+table
+un-\nloading
+kitchen
+lockers
+from post 7.3
+two-card\ndoor
+issue\nwindow
+How many people are needed
+Guards on duty in daytime
+of them round the clock
+daytime only
+Per round-the-clock place: 8760 h a year / 1750 h per person
+5 people
+Round-the-clock places
+Daytime places: 12 h × 365 / 1750 h = 2.5
+Needed in total
+468 people
+Guard staff, decided 26.12
+470 people
+Spare above the posts
+2 people
+Weapon rules
+1.  The duty officer issues a pistol through the window: card, name, number, signature.
+2.  Two people open the store: the duty officer and the shift head.
+3.  Pistols and ammunition are kept in separate safes.
+4.  Armed guards do not leave the zone of their post.
+5.  The shift ends when everything has been handed in.
+6.  There are no weapons in the machine hall, cryogenic zone and energy centres.
+Project assumption
+Ordinary private guards in the canton of Bern are not given pistols to guard a building. So we assume that the authorities\nrecognised CSS as an especially important site and gave its guards rules similar to those of nuclear plant guards\n(the VBWK ordinance). There are no automatic weapons. For now this is an assumption, not a permit.
+How security holds an attack
+The fence and cameras notice people early. The central post locks gates, airlocks and armoured doors and calls the\ncantonal police at once. Staff leave by the escape routes. The tier response pair goes to the place, patrols stay on their\nroutes, special posts and the response group hold the entrances until the police arrive.
+GUARD POST LAYOUT
+special, pistol
+ordinary
+central post
+response group

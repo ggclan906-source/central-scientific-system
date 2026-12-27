@@ -1,0 +1,229 @@
+Tier −3: air distribution
+Underground complex. Set CSS-HQ-V-001, air scheme
+Joint work · 25.12.2026
+of 6
+Tier −3. Blue figure: air supplied to the room; orange: air taken out. All in m³/h. Purple goes to cryogenic zone shaft V1.
+own shaft
+Main ducts in gallery 0.2, at chamber 9.2:\nsupply 89 100 m³/h · 1900×1400 mm\nexhaust 83 200 m³/h · 1600×1400 mm
+Further west:\nsupply 36 800 m³/h · 1500×1000 mm\nexhaust 37 600 m³/h · 1500×1000 mm
+emergency: 190 000 m³/h, intake at the top (helium) and at the floor (nitrogen)
+supply
+exhaust
+cryogenic zone, only through V1
+risers to tiers −2 and −1
+blast and airtight valve
+Balance, normal operation
+m³/h
+Comes in through V4
+Leaves through V5
+Leaves through V1
+Drawn in from the tunnel
+Exhaust is slightly larger than supply: air flows\ninto the complex, not out through the gates.
+Tier −2: air distribution
+Tier −2. Blue figure: air supplied to the room; orange: air taken out. All in m³/h. Purple goes to cryogenic zone shaft V1.
+From V6: supply 4 790 m³/h · 700×400 mm\nexhaust 4 790 m³/h · 700×400 mm
+From V7: supply 8 200 m³/h · 900×500 mm\nexhaust 8 200 m³/h · 900×500 mm
+Whole tier −2
+People at one time
+Supply, m³/h
+Exhaust, m³/h
+How to read this
+Ducts lie in the service floor above corridor K2. A branch goes into each room; only the grille is visible.
+Toilets 7.16: supply 0. Air enters from the corridor and leaves through the exhaust, so the smell does not get out.
+If one riser is closed, the other keeps the whole tier at half the flow.
+Tier −1: air distribution
+Scale 1:581
+Tier −1. Blue figure: air supplied to the room; orange: air taken out. All in m³/h. Purple goes to cryogenic zone shaft V1.
+From V6: supply 12 820 m³/h · 1400×500 mm\nexhaust 16 770 m³/h · 1600×600 mm
+From V7: supply 4 490 m³/h · 500×500 mm\nexhaust 4 490 m³/h · 500×500 mm
+Whole tier −1
+by room: sheet 4
+Canteen 7.11: exhaust exceeds supply because of the kitchen hood. The missing air comes from the corridor.
+Subsidiaries D1 and D2 are broken down by room on sheet 4.
+Conference hall 7.7 and canteen 7.11: the flow is calculated for a full room. When it is empty, a carbon dioxide sensor partly closes the damper.
+Subsidiary D1 by room (D2 is a mirror image)
+Scale 1:200
+Every room is closed, so each has its own supply grille and its own exhaust grille. All in m³/h.
+corridor   +600  −600
+Security, reception\npeople 2
+Cloakroom, toilets
+Purchasing and delivery\npeople 14
+Video link to factories\npeople 7
+Sample archive\npeople 5
+Reception room\npeople 3
+Lawyers, contracts\npeople 18
+Accounting\npeople 3
+Server room
+Kitchen, rest\npeople 8
+passage to stair L4   +100  −100
+Meeting room\npeople 4
+Director's\noffice\npeople 3
+entrance
+People
+Supply
+Exhaust
+Calculated by
+Security, reception
+1 change/h
+100 per fixture + cloakroom
+Purchasing and delivery
+people
+Video link to factories
+Sample archive
+Meeting room
+Lawyers, contracts
+Accounting
+Kitchen, rest
+people + hood
+Reception room
+Director's office
+D1.c
+Subsidiary, corridor
+D1.p
+Passage to stair L4
+D1.e
+Entrance
+Whole complex
+It used to say “+2.6 −2.6”. Those were thousands: 2 640 m³/h for the whole complex. Now it is 5 180 m³/h, listed by room.
+The norm was raised from 36 to 45 m³/h per person. Carbon dioxide is then about 900 ppm, which is good air for work.
+Even in an empty room the air is fully renewed once an hour.
+Exhaust exceeds supply by 1 100 m³/h: toilets and the kitchen hood. The rest comes from the corridor, so smells do not get out.
+One grille gives up to 320 m³/h. Where more is needed there are several: no draught and no noise.
+Helium recovery and noise protection
+Three helium paths: the first two release nothing
+1. Normal operation
+Cryostats\nand tanks 3.1
+Evaporated\nhelium
+Compressors\n(2 + 1 spare)
+Liquefiers
+Liquid again,\nback to tanks
+2. Fault: a safety valve opened, a cryostat lost its vacuum
+Cryostat 1000 L\n= 750 m³ of gas
+Closed\nmanifold
+Heater
+Gasholder\n800 m³ (3.4)
+Compressor,\ncylinders
+Purifying and\nliquefiers
+3. Accident: a pipe burst in the hall itself, the gas is already in the air
+O₂ sensor
+Siren, people\nleave
+Exhaust V1\n190 000 m³/h
+Silencer
+9 m stack,\njet upwards
+Air with some\nhelium and nitrogen
+Why the third path cannot be closed
+190 000 m³/h is twice the normal air flow of the whole complex. One cryostat adds 2–3 % helium to it.
+Helium and nitrogen are not toxic and do not warm the climate: air is 78 % nitrogen anyway.
+The danger is different: they displace oxygen. If the exhaust were closed, people in the hall would suffocate.
+It is a pity to lose helium: it is expensive and cannot be replaced. So it is caught earlier, on paths 1 and 2.
+Noise on the surface
+Shaft
+At the fan, dB
+House, m
+Untreated, dB
+Silencer, dB
+With silencer, dB
+When it is noisy
+always
+emergency exhaust
+accident; daytime test
+stair pressurisation
+fire; daytime test
+diesels
+grid failure; daytime test
+Only V4 and V5 run at night: together about 32 dB at the nearest house. That is quieter than a calm room. The Swiss night limit is 45 dB (residential zone).
+How we silence it
+The fans stand below, under 100 m of rock, on spring mounts.
+Splitter silencers in the shafts: 3 m at the bottom and 2 m at the top. The splitters are stone wool in steel sheets.
+Acoustic louvres at the top; air speed in them is no more than 2.5 m/s, so they do not whistle.
+The diesels have double exhaust silencers. Tested once a month, only in daytime.
+Estimated with simple formulas: fan noise from flow and pressure, attenuation by distance only. Diesel noise (125 dB) and the silencers are my assumption.\nA real project needs measurements and a calculation by an acoustician.
+Air flow schedule by room
+Tier
+Room
+Subsidiary 1 (sheet 4)
+sum of the rooms
+Subsidiary 2 (same as D1)
+Lift hall, tier −1
+Visitors' gallery (behind glass,…
+Visitors' foyer and corridor
+Projection room, interpreters
+Lift vestibule, card check
+Communications room (internet, satellite,…
+Cipher room (special clearance)
+VHF/UHF, HF and VLF radio room
+Conference hall 1 (projector)
+Conference hall 2
+Meeting rooms
+Lawyers, planning department
+Canteen
+people + kitchen hood
+5 changes/h
+Duty shift rest room
+Office of the complex director
+Director's reception
+Consultants and envoys of science…
+Protected waiting room at L1
+own air
+Protected waiting room at L2
+Protected waiting room at L3
+Protected waiting room at L4
+Protected waiting room at L7
+Corridor, tier −1
+Waiting area
+Foundation boardroom
+Chairman of the board
+Foundation reception and secretariat
+Chairman of the Science Council
+Foundation accounting and HR
+Operations hall (double height, up to…
+Science Council: hall
+Gallery overlooking the machine hall…
+Lift hall, tier −2
+Shift briefing before the hall
+Shift logs and archive
+Operators' rest room
+Science Council conference hall…
+Science Council rest room
+Science Council lawyers
+Operator rooms by field
+Shift supervisor's office
+Shift planning room
+Central security post (video wall,…
+Security servers, camera archive
+Guards' lockers and rest room
+Corridor, tier −2
+Main gallery (8 m roadway),…
+area
+WOPR machine hall — superconducting…
+Lower service gallery (4 m)
+Western transverse gallery
+Cryogenic plant (nitrogen 77 K → helium…
+Eastern transverse gallery
+Data archive — hard disk…
+Electric cart parking
+Lower gallery, western part (to…
+Transverse gallery at energy centre B
+Store and board repair workshop
+Analog bay (shielded,…
+Lift hall, tier −3
+Liquid nitrogen and helium store
+Cryogenic gallery (pipes to…
+Cryogenic control room (cooling desk, window…
+Helium gasholder
+Tape archive (long-term storage)
+Cable floor under the operations hall
+Energy centre A: transformers and boards
+Energy centre A: batteries
+2 changes/h
+Energy centre A: fuel 40 m³
+Energy centre B: transformers and boards
+Energy centre B: batteries
+Energy centre B: fuel 40 m³
+Chiller plant
+Ventilation chamber, filters
+Technical department: duty fault…
+Duty workshop: electronics,…
+Protected waiting room at L6
+Protected waiting room at L8
+Rooms Zh are normally ventilated by the common system, in a fire from their own cylinders.  Supply and exhaust in m³/h. 45 m³/h per person or one full change per hour, whichever is greater.

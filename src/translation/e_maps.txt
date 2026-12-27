@@ -1,0 +1,20 @@
+Portal, checkpoint
+1. Overview map · 7 × 7 km
+LV95 coordinates, metres · swisstopo map
+2. Local map · 3 × 2.6 km
+3. Relief of the whole valley · 50 m contours
+LV95 coordinates, metres · swisstopo heights, swissALTI3D 2 m
+4. Relief around the complex · 5 m contours
+up to 8° — almost level, easy to build
+8–15° — can be built on, needs grading
+15–25° — only with retaining walls
+25–35° — avalanche and landslide danger
+over 35° — cliffs, do not build
+5. Slopes: where building is possible
+Council checkpoint
+6. Close-up: from the portal to the council
+7. Profile of our own road to the council
+distance, m
+height above sea level, m
+ground
+road
